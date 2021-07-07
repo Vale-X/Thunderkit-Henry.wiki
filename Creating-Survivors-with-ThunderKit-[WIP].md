@@ -7,7 +7,7 @@ The ThunderHenry Unity project is a fully set up ThunderKit project with Rain Of
 
 * [R2API](https://thunderstore.io/package/tristanmcpherson/R2API/)
 * [StubbedShaderConverter](https://github.com/Vale-X/StubbedShaderConverter)
-* KingEnderBrine's [SerializableEntityState Editor](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#serializableentitystate-editor-script) script
+* KingEnderBrine's [SerializableEntityState Editor script](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#serializableentitystate-editor-script)
 * Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#prefabreferencepropertydrawer)
 * PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#unlockabledef-creator)
 
