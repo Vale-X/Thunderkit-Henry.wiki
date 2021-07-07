@@ -6,8 +6,9 @@ This is a guide for the creation of Survivors within Risk of Rain 2, using Thund
 The ThunderHenry Unity project is a fully set up ThunderKit project with Rain Of Stages installed, along with some additional tools and packages in to make development a bit easier. This includes:
 
 * [R2API](https://thunderstore.io/package/tristanmcpherson/R2API/)
-* KingEnderBrine's SerializableEntityState Editor script
-* Ghor (RoR2 Developer)'s PrefabReferencePropertyDrawer
-* PassivePicasso (Twiner)'s UnlockableDef Creator
 * [StubbedShaderConverter](https://github.com/Vale-X/StubbedShaderConverter)
+* KingEnderBrine's [SerializableEntityState Editor](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#serializableentitystate-editor-script) script
+* Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#prefabreferencepropertydrawer)
+* PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#unlockabledef-creator)
+
 
