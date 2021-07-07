@@ -1,3 +1,5 @@
+A list of various utilities included within the ThunderHenry project and a short explanation of their use.
+
 ## SerializableEntityState Editor script
 Created by: KingEnderBrine
 
