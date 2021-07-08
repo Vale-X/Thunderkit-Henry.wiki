@@ -11,4 +11,6 @@ The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages insta
 * Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#prefabreferencepropertydrawer)
 * PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#unlockabledef-creator)
 
+The main bulk of the content is within the `Survivors` folder. Inside is `ThunderHenry` folder which contains the ThunderHenry survivor assembly definition and related content.. If you duplicate this folder, the newly created folder's content will reference the previous folder... [ADD MORE]
+
 # ThunderKit Workflow
