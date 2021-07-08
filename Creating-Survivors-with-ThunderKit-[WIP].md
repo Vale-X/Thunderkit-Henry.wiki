@@ -1,5 +1,5 @@
 # Introduction
-**This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs.**
+**This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised, but not necessary.**
 
 This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the [ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry) by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
 
@@ -11,4 +11,4 @@ The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages insta
 * Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#prefabreferencepropertydrawer)
 * PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#unlockabledef-creator)
 
-
+# ThunderKit Workflow
