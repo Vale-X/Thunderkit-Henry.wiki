@@ -1,10 +1,5 @@
 A list of various utilities included within the ThunderHenry project and a short explanation of their use.
 
-## StubbedShaderConverter
-Created by: Vale-X
-
-An RoR2 plugin (add release link here) that converts 'Stubbed' shaders into Hopoo Equivelents at runtime. Also contains other utilities such as KomradeSpectre's MaterialControllerComponent and a function for adding them to any GameObject. `Currently contained within the Assemblies folder. Replace with package version upon release`.
-
 ## SerializableEntityState Editor script
 Created by: KingEnderBrine
 
