@@ -16,6 +16,8 @@ The main bulk of the content is within the `Survivors` folder. Inside is `Thunde
 # ThunderKit Workflow
 Creation of survivors differ massively between the original Henry and ThunderKit Henry creation. This is due to the fact that you have access to all of the components and scripts that are within Risk of Rain 2; because of this, you can create an entire survivor without using an existing one as a base (which is what original Henry does). 
 
+[IMAGE HERE]
+
 `ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. See [Body Components](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#body-components) for a descriptive list of what each component within ThunderHenryBody does.
 
 **Important Note: While working with RoR2 Components, you may see much more variables within than expected. Most of these are private variables that are set by the component itself, and do not need to be set within Unity.**
