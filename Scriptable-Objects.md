@@ -31,4 +31,7 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 | ProjectileGhostReplacements | For replacing the `ProjectileGhosts` connected to a `Projectile`.                                                                                                         |
 | MinionSkinReplacements      | Any Minions created by the Survivor can have their SkinDefs replaced here.                                                                                                |
 
-## 
+## SkillDef
+**ThunderHenry example:** `ThunderHenry/Definitions/Skills/SlashSkillDef`
+
+`SkillDefs` are used to define attributes of a skill on a survivor or other character. The `ActivationState` must be set to a script that inherits from `EntityState` or it's subclasses. Without the use of the 
