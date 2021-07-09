@@ -23,7 +23,7 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Skill Locator:`** Contains all of the GenericSkill Families for primary, secondary, etc. Also location for Passive skill setting.
 * **`Entity State Machine:`** Each named EntityStateMachine acts as a 'holder' for EntityStates (Skills).
 * **`Generic Skill:`** Skill Family container for use with Skill States. Displays in lobby loadout selection.
-* **`Henry Controller:`** A custom component (HenryController.cs in Scripts > Components) for handling extra visuals.
+* **`Henry Controller:`** A custom component (`HenryController.cs` in `Survivors/ThunderHenry/Scripts/Components`) for handling extra visuals.
 
 ### Body mdl Components
 * **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be the body model.
