@@ -1,21 +1,19 @@
 # Body Components
-A list of components required for a working player BodyPrefab, based on what is attached to ThunderHenryBody.
+A list of components used within ThunderHenry with a short description of each.
 
-## Required
-If any of these Components are missing or not set-up correctly, issues will arise.
-
+**Body Prefab Components**
 * **Rigidbody and Capsule Component:** Required for the character to have Physics, Collision, and be targetable by enemies.
 * **Character Body:** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
 * **Character Motor:** Used to control motion of the Body, you can set your character's Mass and Air Control here.
-* **Character Direction:** 
+* **Character Direction:** While CharacterMotor is for positioning, CharacterDirection is used for the rotation and turn speed.
+* **Kinematic Character Motor:** Provides more in-depth physics and motion.
+* **Character Network Transform:** Provides information on player's transform to the network, for positioning in multiplayer.
+* **Camera Target Params:** For holding info on how the Camera should behave through a CharacterCameraParams ScriptableObject.
+* **Model Locator:** 
+
+**Body mdl Components**
 * **Character Model:** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
 * **Child Locator:** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
-
-## Necessary
-Components that are necessary or highly reccomended for player BodyPrefabs.
-
-## Optional
-Optional components that enhance the survivor, but shouldn't cause too many issues if missing.
 
 # Editor Addons
 A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
