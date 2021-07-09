@@ -1,14 +1,14 @@
 # Body Components
 A list of components used within ThunderHenry with a short description of each.
 
-**Body Prefab Components**
+### Body Prefab Components
 * **`Rigidbody and Capsule Component:`** Required for the character to have Physics, Collision, and be targetable by enemies.
 * **`Character Body:`** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
 * **`Character Motor:`** Used to control motion of the Body, you can set your character's Mass and Air Control here.
-* **`Character Direction:`** While CharacterMotor is for positioning, CharacterDirection is used for the rotation and turn speed.
+* **`Character Direction:`** While CharacterMotor is for positioning, `Character Direction` is used for the rotation and turn speed.
 * **`Kinematic Character Motor:`** Provides more in-depth physics and motion.
 * **`Character Network Transform:`** Provides information on player's transform to the network, for positioning in multiplayer.
-* **`Camera Target Params:`** For holding info on how the Camera should behave through a CharacterCameraParams ScriptableObject.
+* **`Camera Target Params:`** For holding info on how the Camera should behave through a `CharacterCameraParams ScriptableObject`.
 * **`Model Locator:`** Provides an easy way to get the `mdlHenry` and `ModelBase` GameObjects through code.
 * **`Input Bank Test:`** Handles input from the player, like keybinds. Also holds information like aiming.
 * **`Health Component:`** Handles damage, healing and other health related effects.
@@ -17,7 +17,7 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Interaction Driver:`** Handles player Interaction input with items and interactibles (like portals, newt altars, etc).
 * **`Interactor:`** Handles radius and interaction targeting. Also calls the interaction with the target itself.
 * **`Set State On Hurt:`** Handles character states when receiving damage (freeze, stun, etc).
-* **`Character Death Behaviour:`** Controls what happens on Death, player's 
+* **`Character Death Behaviour:`** Controls what happens on Death. `DeathState` should be used to enable Ragdoll.
 * **`Network State Machine:`** Handles State Machines on the character in relation to the network.
 * **`Sfx Locator:`** Holds sound strings for death, landing, etc.
 * **`Skill Locator:`** Contains all of the GenericSkill Families for primary, secondary, etc. Also location for Passive skill setting.
@@ -25,10 +25,18 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Generic Skill:`** Skill Family container for use with Skill States. Displays in lobby loadout selection.
 * **`Henry Controller:`** A custom component (HenryController.cs in Scripts > Components) for handling extra visuals.
 
-**Body mdl Components**
-* **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be main character model.
-* **`Model Skin Controller:`** 
-* **`Child Locator:`** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
+### Body mdl Components
+* **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be the body model.
+* **`Model Skin Controller:`** Holds all SkinDefs relating to the Survivor, including default skin.
+* **`Dynamic Bone:`** Local physics simulation on the character. For Henry, it's the bandana on his head.
+* **`Footstep Handler:`** For the footstep sound and dust effect when walking/running.
+* **`Animation Events:`** Handles triggers within animations, allowing animations to cause sounds or spawn prefabs.
+* **`Ragdoll Controller:`** Settings for when the player Ragdolls (on death). All `Bones` must have RigidBody and Collider.
+* **`Aim Animator:`** Settings for 'Aiming animation', `AimPitch` and `AimYaw` in the `animHenry` controller.
+* **`Model Panel Parameters:`** Holds Camera and Focus offset transforms.
+* **`Hurt Box Group:`** Contains character HurtBoxes - colliders for damage related effects.
+* **`Hit Box Group:`** Contains Hit Boxes for attacks (usaully melee). Size of Hitbox determines area of attack.
+* **`Child Locator:`** Used to locate various parts of the prefab through code.
 
 # Editor Addons
 A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
