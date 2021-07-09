@@ -9,6 +9,8 @@ An editor script that provides a dropdown selection for any SerializableEntitySt
 ## PrefabReferencePropertyDrawer
 Created by: Ghor
 
+**`NOTE: PrefabReferencePropertyDrawer is not meant to be distributed at this time. As such, it has been removed from the project for now. We must wait until Hopoo (or Ghor) has officially released the script under a License.`**
+
 An editor script that allows you to reference GameObjects contained inside a Prefab within ScriptableObjects and other locations. Required if you want to correctly set up a SkinDef with a ScriptableObject for your survivor. Allows you to drag and drop a GameObject from inside a Prefab to a ScriptableObject or other reference outside of said prefab. Contained within the `Editor` folder of the Unity Assets folder.
 
 ## UnlockableDef Creator
