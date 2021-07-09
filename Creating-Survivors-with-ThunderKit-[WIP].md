@@ -1,7 +1,7 @@
 # Introduction
 **This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised, but not necessary.**
 
-This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the [ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry) by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
+This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the **[ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry)** by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
 
 The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages installed, along with some additional tools and packages added to make development a bit easier. This includes:
 
@@ -19,11 +19,11 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 [IMAGE HERE]
 
 ### Prefabs
-`ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. [See Body Components for a descriptive list](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#body-components) of what each component within ThunderHenryBody does. Other prefabs, such as for projectiles, visual effects, and others, also need to be given the correct components in order to function.
+`ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. **[See Body Components for a descriptive list](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#body-components)** of what each component within ThunderHenryBody does. Other prefabs, such as for projectiles, visual effects, and others, also need to be given the correct components in order to function.
 
 **Important Note: While working with RoR2 Components, you may see much more variables within than expected. Most of these are private variables that are set by the component itself, and do not need to be set within Unity.**
 
 ### Scriptable Objects
 Along with full prefabs, a feature that was not available previously is the use of `ScriptableObjects`. These are creatable assets that contain code and variables. `ScriptableObjects`  (Such as SkillDefs) were previously created within c# code, but through the use of Thunderkit, you can instead create them directly within Unity. An example of this would be `ThunderHenryDef` within `ThunderHenry/Definitions'; simply including this within the `SerializableContentPack` will add the survivor to the lobby survivor menu.
 
-The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's [Scriptable Objects and Definitions here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects).
+The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's **[Scriptable Objects and Definitions here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects)**.
