@@ -2,7 +2,7 @@ This is a page that will describe the various ScriptableObjects ThunderKit gives
 
 # Definitions
 
-### SurvivorDef 
+## SurvivorDef 
 `ThunderHenry example: ThunderHenry/Definitions/ThunderHenryDef` 
  
 The actual definition of the survivor - determines what appears on the survivor selection menu in the lobby. Must be added to the `SerializableContentPack` along with the related `BodyPrefab` and `UnlockableDef` (ThunderHenry has code that automatically adds UnlockableDefs with Achievements to the Content Pack).
@@ -16,7 +16,7 @@ The actual definition of the survivor - determines what appears on the survivor 
 | DesiredSortPosition | The sort position of the Survivor within the list. `13` is the last vanilla survivor.                           |
 | Hidden              | If true, the survivor is not visible in the list until unlocked.                                                |
 
-### SkinDef
+## SkinDef
 `ThunderHenry example: ThunderHenry/Definitions/Skins/skinThunderHenryDefault`
 
 Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be added to the `ModelSkinController` within the `BodyPrefab's` `mdl` component (For an example, `ThunderHenry/HenryAssets/ThunderHenryBody > mdlHenry GameObject > ModelSkinController component`). The proper setup for SkinDefs requires the **[PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#prefabreferencepropertydrawer)**, which was created by Ghor (A Risk of Rain 2 Developer). Without this, it is impossible to reference GameObjects nested within a Prefab from outside of it (the definition).
