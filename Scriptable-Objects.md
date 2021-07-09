@@ -1,4 +1,4 @@
-Descriptions of various ScriptableObjects (Usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are not self-explanatory.
+Descriptions of various ScriptableObjects (Usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are `not self-explanatory`.
 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
