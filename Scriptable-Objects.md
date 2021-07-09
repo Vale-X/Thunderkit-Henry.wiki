@@ -1,7 +1,5 @@
 This is a page that will describe the various ScriptableObjects ThunderKit gives access to, specifically in relation to Survivor Creation.
 
-# Definitions
-
 ## SurvivorDef 
 **ThunderHenry example:** `ThunderHenry/Definitions/ThunderHenryDef` 
  
