@@ -1,4 +1,4 @@
-Descriptions of various ScriptableObjects (Usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are **not self-explanatory**.
+Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are not self-explanatory.
 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
@@ -48,3 +48,13 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 | InterruptPriority      | The priority of this skill. Overrides a currently activated skill in the same `EntityStateMachine` if the InterruptPriority of the current skill is the same or lower.                                                                                    |
 | IsCombatSkill          | Determines if the skill activates combat related timers. Cancels Out-Of-Combat items and effects if activated while true.                                                                                                                                 |
 | MustKeyPress           | If true, each activation of the skill requires a new key press. If false, the skill will continuously activate while the key is held down (if available).                                                                                                 |
+
+## SkillFamily
+**ThunderHenry example:** `ThunderHenry/Definitions/Skills/Families/ThunderHenrySecondaryFamily`
+
+`SkillFamilies` contain the `SkillDefs` for a slot (Primary, Secondary, etc) and are used within the `GenericSkill` components in a `BodyPrefab`. This is also where UnlockableDefs are attached to skills, making them require an achievement if set-up correctly.
+
+| Variable            | Description                                                   |
+|---------------------|---------------------------------------------------------------|
+| Variants            | Contains the relevant `SkillDef` and `UnlockableDef`, if any. |
+| DefaultVariantIndex | The default skill that is selected/used within the Family.    |
