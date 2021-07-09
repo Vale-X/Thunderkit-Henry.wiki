@@ -2,6 +2,16 @@ This is a page that will describe the various ScriptableObjects ThunderKit gives
 
 # Definitions
 
-**SurvivorDef**  
-`ThunderHenry example: ThunderHenry/Definitions/ThunderHenryDef`  
-The actual definition of the survivor - determines what appears on the survivor selection menu in the lobby. `BodyPrefab (Prefab to be used in-game)` and `DisplayPrefab (Prefab to be used in Survivor Select)` are the most important variables here. The referenced `BodyPrefab` must be in the `SerializedContentPack`. `Tokens` are used to fill out relevant information, like the Name, Description and Outro text. `PrimaryColour` determines the UI colouration in the Survivor Select screen. `DesiredSortPosition` determines where in the list the survivor is located, 13 being the last of the vanilla survivors (as of the Anniversary Update).
+### SurvivorDef 
+`ThunderHenry example: ThunderHenry/Definitions/ThunderHenryDef` 
+ 
+The actual definition of the survivor - determines what appears on the survivor selection menu in the lobby. Must be added to the `SerializableContentPack` along with the related `BodyPrefab` and `UnlockableDef` (ThunderHenry has code that automatically adds UnlockableDefs with Achievements to the Content Pack).
+| Variable            | Description                                                                                                     |
+|---------------------|-----------------------------------------------------------------------------------------------------------------|
+| BodyPrefab          | The main prefab used in-game duraing a run.                                                                     |
+| DisplayPrefab       | The prefab used in the main menu to display the survivor.                                                       |
+| UnlockableDef       | If filled, the achievement related to the UnlockableDef must be achieved in order for the survivor to appear.   |
+| Tokens              | Should be added by R2API's LanguageAPI, Tokens include the survivor's name, description and outro flavour text. |
+| PrimaryColor        | Determines the colour of the Loadout UI when the survivor is selected.                                          |
+| DesiredSortPosition | The sort position of the Survivor within the list. `13` is the last vanilla survivor.                           |
+| Hidden              | If true, the survivor is not visible in the list until unlocked.                                                |
