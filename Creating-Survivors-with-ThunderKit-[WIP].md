@@ -11,6 +11,7 @@ The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages insta
 * Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#prefabreferencepropertydrawer)
 * PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Utilities#unlockabledef-creator)
 
-The main bulk of the content is within the `Survivors` folder. Inside is `ThunderHenry` folder which contains the ThunderHenry survivor assembly definition and related content.. If you duplicate this folder, the newly created folder's content will reference the previous folder... [ADD MORE]
+The main bulk of the content is within the `Survivors` folder. Inside is `ThunderHenry` folder which contains the ThunderHenry survivor assembly definition and related content. If you duplicate this folder, the newly created folder's content will reference the previous folder. Please keep this in mind, and perhaps use two seperate instances of the ThunderHenry project - one for reference, and one for your custom survivor development.
 
 # ThunderKit Workflow
+Creation of survivors differ massively between the original Henry and ThunderKit Henry creation. This is due to the fact that you have access to all of the components and scripts that are within Risk of Rain 2; because of this, you can create an entire survivor without using an existing one as a base (which is what original Henry does). `ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. See [Necessary Components]() for a list of 
