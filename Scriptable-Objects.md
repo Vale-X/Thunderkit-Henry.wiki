@@ -54,7 +54,7 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 
 `SkillFamilies` contain the `SkillDefs` for a slot (Primary, Secondary, etc) and are used within the `GenericSkill` components in a `BodyPrefab`. This is also where UnlockableDefs are attached to skills, making them require an achievement if set-up correctly.
 
-| Variable            | Description                                                                                                               |
+| Variable            | Description                                                   |
 |---------------------|---------------------------------------------------------------|
 | Variants            | Contains the relevant `SkillDef` and `UnlockableDef`, if any. |
 | DefaultVariantIndex | The default skill that is selected/used within the Family.    |
