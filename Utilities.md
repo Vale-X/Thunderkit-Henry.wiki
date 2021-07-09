@@ -21,7 +21,9 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Network State Machine:`** Handles State Machines on the character in relation to the network.
 * **`Sfx Locator:`** Holds sound strings for death, landing, etc.
 * **`Skill Locator:`** Contains all of the GenericSkill Families for primary, secondary, etc. Also location for Passive skill setting.
-* **`Entity State Machine:`** Each named EntityStateMachine acts as a 'holder' for EntityStates (Skills). Multiple for using more than 1 skill at once.
+* **`Entity State Machine:`** Each named EntityStateMachine acts as a 'holder' for EntityStates (Skills).
+* **`Generic Skill:`** Skill Family container for use with Skill States. Displays in lobby loadout selection.
+* **`Henry Controller:`** A custom component (HenryController.cs in Scripts > Components) for handling extra visual components.
 
 **Body mdl Components**
 * **`Character Model:`** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
