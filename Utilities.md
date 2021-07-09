@@ -1,4 +1,23 @@
-A list of various utilities included within the ThunderHenry project and a short explanation of their use.
+# Necessary Components
+A list of components required for a working player BodyPrefab, based on what is attached to ThunderHenryBody.
+
+## Required
+If any of these Components are missing or not set-up correctly, issues will arise.
+
+* **Rigidbody and Capsule Component:** 
+* **Character Body:** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
+* **Character Motor:** Used to control motion of the Body, you can set your character's Mass and Air Control here.
+* **Character Model:** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
+* **Child Locator:** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
+
+## Necessary
+Components that are necessary or highly reccomended for player BodyPrefabs.
+
+## Optional
+Optional components that enhance the survivor, but shouldn't cause too many issues if missing.
+
+# Editor Addons
+A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
 
 ## SerializableEntityState Editor script
 Created by: KingEnderBrine
