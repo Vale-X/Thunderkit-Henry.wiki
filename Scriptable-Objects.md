@@ -56,5 +56,5 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 
 | Variable            | Description                                                   |
 |---------------------|---------------------------------------------------------------|
-| Variants            | Contains the relevant `SkillDef` and `UnlockableDef`, if any. |
+| Variants            | Contains the relevant `SkillDef`. Add an `UnlockableDef` in order to lock the skill behind an Achievement. |
 | DefaultVariantIndex | The default skill that is selected/used within the Family.    |
