@@ -1,12 +1,13 @@
-# Necessary Components
+# Body Components
 A list of components required for a working player BodyPrefab, based on what is attached to ThunderHenryBody.
 
 ## Required
 If any of these Components are missing or not set-up correctly, issues will arise.
 
-* **Rigidbody and Capsule Component:** 
+* **Rigidbody and Capsule Component:** Required for the character to have Physics, Collision, and be targetable by enemies.
 * **Character Body:** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
 * **Character Motor:** Used to control motion of the Body, you can set your character's Mass and Air Control here.
+* **Character Direction:** 
 * **Character Model:** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
 * **Child Locator:** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
 
