@@ -1,4 +1,6 @@
-This is a page that will describe the various ScriptableObjects ThunderKit gives access to, specifically in relation to Survivor Creation.
+Descriptions of various ScriptableObjects (Usually Definitions) that relate to Survivor creation. Includes Tables that describe or notes variables that are not self-explanatory.
+
+**`About Tokens:`** Tokens must be added to the game through `R2API's` `LanguageAPI`. An example can be seen within `ThunderHenry/Scripts/Tokens.cs`. The tokens must be manually entered into the string token variable, so keep that in mind if you make any changes to Tokens throughout development.
 
 ## SurvivorDef 
 **ThunderHenry example:** `ThunderHenry/Definitions/ThunderHenryDef` 
@@ -9,7 +11,6 @@ The actual definition of the survivor - determines what appears on the survivor 
 | BodyPrefab          | The main prefab used in-game duraing a run.                                                                     |
 | DisplayPrefab       | The prefab used in the main menu to display the survivor.                                                       |
 | UnlockableDef       | If filled, the achievement related to the `UnlockableDef` is required in order for the survivor to appear.        |
-| Tokens              | Should be added by `R2API's LanguageAPI`, Tokens include the survivor's name, description and outro flavour text. |
 | PrimaryColor        | Determines the colour of the Loadout UI when the survivor is selected.                                          |
 | DesiredSortPosition | The sort position of the Survivor within the list. `13` is the last vanilla survivor.                           |
 | Hidden              | If true, the survivor is not visible in the list until unlocked.                                                |
@@ -21,8 +22,6 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 | Variable                    | Description                                                                                                                                                               |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | BaseSkins                   | Used for alternate skins, `RendererInfos` not in the `SkinDef` will instead use the attributes from the `BaseSkin` instead.                                                     |
-| Icon                        | The Icon of the skin, usually following [this template].                                                                                                                  |
-| NameToken                   | The related Token for the skin's name, displayed to the player in the Survivor Loadout menu.                                                                              |
 | UnlockableDef               | Required Unlockable for the Skin. If the related Achievement isn't unlocked, the skin will be unavailable. Leave empty for the Default skin.                                    |
 | RootObject                  | Must be the `mdl` GameObject of the Body Prefab relating to the skin.                                                                                                     |
 | RendererInfos               | Model Renderers that are affected by the skin and their new material. The default skin must match the `RendererInfo`s within `BodyPrefab's` `CharacterModel` `BaseRendererInfos` within the `mdl` GameObject. |
@@ -34,4 +33,4 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 ## SkillDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Skills/SlashSkillDef`
 
-`SkillDefs` are used to define attributes of a skill on a survivor or other character. The `ActivationState` must be set to a script that inherits from `EntityState` or it's subclasses. Without the use of the 
+`SkillDefs` are used to define attributes of a skill on a survivor or other character. The `ActivationState` must be set to a script that inherits from `EntityState` or it's subclasses. Without the use of the [SerializableEntityState Editor script](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#serializableentitystate-editor-script), the ActivationState requires a very specific string in order to work.
