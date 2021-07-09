@@ -14,7 +14,14 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Health Component:`** Handles damage, healing and other health related effects.
 * **`Team Component:`** Set the 'Team' of a player, for handling AI interactions and friendly fire.
 * **`Equipment Slot:`** Self Explanatory. Holds the Equipment the player picks up, and handles equipment related code.
-* **`Interaction Driver:`** Enables interaction
+* **`Interaction Driver:`** Handles player Interaction input with items and interactibles (like portals, newt altars, etc).
+* **`Interactor:`** Handles radius and interaction targeting. Also calls the interaction with the target itself.
+* **`Set State On Hurt:`** Handles character states when receiving damage (freeze, stun, etc).
+* **`Character Death Behaviour:`** Controls what happens on Death, player's 
+* **`Network State Machine:`** Handles State Machines on the character in relation to the network.
+* **`Sfx Locator:`** Holds sound strings for death, landing, etc.
+* **`Skill Locator:`** Contains all of the GenericSkill Families for primary, secondary, etc. Also location for Passive skill setting.
+* **`Entity State Machine:`** Each named EntityStateMachine acts as a 'holder' for EntityStates (Skills). Multiple for using more than 1 skill at once.
 
 **Body mdl Components**
 * **`Character Model:`** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
