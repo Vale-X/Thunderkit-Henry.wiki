@@ -1,5 +1,4 @@
 # Introduction
-### **Disclaimer: ThunderHenry currently does not have WWise or sounds setup.**
 **This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised, but not necessary.**
 
 This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the [ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry) by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
