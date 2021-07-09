@@ -26,7 +26,7 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Henry Controller:`** A custom component (HenryController.cs in Scripts > Components) for handling extra visuals.
 
 **Body mdl Components**
-* **`Character Model:`** Contains renderer info and item display information. Last BaseRendererInfos entry must be main character mesh..
+* **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be main character model.
 * **`Model Skin Controller:`** 
 * **`Child Locator:`** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
 
