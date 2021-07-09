@@ -38,6 +38,8 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Hit Box Group:`** Contains Hit Boxes for attacks (usaully melee). Size of Hitbox determines area of attack.
 * **`Child Locator:`** Used to locate various parts of the prefab through code.
 
+**There are other Components that can be attached to the BodyPrefab but are not used in ThunderHenry. Feel free to follow the [Asset Extraction tutorial](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) by Nebby to create a decompiled unity version of Risk Of Rain 2, which will allow you to view all vanilla body prefabs and their components in `Assets/Resources/Prefabs/CharacterBodies`.**
+
 # Editor Addons
 A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
 
