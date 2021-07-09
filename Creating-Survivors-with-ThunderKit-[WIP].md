@@ -24,4 +24,4 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 Along with full prefabs, a feature that was not available previously is the use of `ScriptableObjects`. These are creatable assets that contain code and variables. `ScriptableObjects` were previously created within c# code, but through the use of Thunderkit, you can instead create them directly within Unity. An example of this would be `ThunderHenryDef` within `ThunderHenry/Definitions'; simply including this within the `SerializableContentPack` will add the survivor to the lobby survivor menu.
 
-The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category.
+The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's `ScriptableObjects` [on this page]().
