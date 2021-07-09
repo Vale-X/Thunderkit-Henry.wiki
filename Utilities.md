@@ -2,18 +2,23 @@
 A list of components used within ThunderHenry with a short description of each.
 
 **Body Prefab Components**
-* **Rigidbody and Capsule Component:** Required for the character to have Physics, Collision, and be targetable by enemies.
-* **Character Body:** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
-* **Character Motor:** Used to control motion of the Body, you can set your character's Mass and Air Control here.
-* **Character Direction:** While CharacterMotor is for positioning, CharacterDirection is used for the rotation and turn speed.
-* **Kinematic Character Motor:** Provides more in-depth physics and motion.
-* **Character Network Transform:** Provides information on player's transform to the network, for positioning in multiplayer.
-* **Camera Target Params:** For holding info on how the Camera should behave through a CharacterCameraParams ScriptableObject.
-* **Model Locator:** 
+* **`Rigidbody and Capsule Component:`** Required for the character to have Physics, Collision, and be targetable by enemies.
+* **`Character Body:`** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
+* **`Character Motor:`** Used to control motion of the Body, you can set your character's Mass and Air Control here.
+* **`Character Direction:`** While CharacterMotor is for positioning, CharacterDirection is used for the rotation and turn speed.
+* **`Kinematic Character Motor:`** Provides more in-depth physics and motion.
+* **`Character Network Transform:`** Provides information on player's transform to the network, for positioning in multiplayer.
+* **`Camera Target Params:`** For holding info on how the Camera should behave through a CharacterCameraParams ScriptableObject.
+* **`Model Locator:`** Provides an easy way to get the `mdlHenry` and `ModelBase` GameObjects through code.
+* **`Input Bank Test:`** Handles input from the player, like keybinds. Also holds information like aiming.
+* **`Health Component:`** Handles damage, healing and other health related effects.
+* **`Team Component:`** Set the 'Team' of a player, for handling AI interactions and friendly fire.
+* **`Equipment Slot:`** Self Explanatory. Holds the Equipment the player picks up, and handles equipment related code.
+* **`Interaction Driver:`** Enables interaction
 
 **Body mdl Components**
-* **Character Model:** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
-* **Child Locator:** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
+* **`Character Model:`** Attached to the `mdlHenry` GameObject, this is required to display a character model and any visual components correctly.
+* **`Child Locator:`** Used to locate various parts of the prefab through code easily, this is a widely used component that the game uses frequently.
 
 # Editor Addons
 A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
