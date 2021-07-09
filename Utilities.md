@@ -3,9 +3,9 @@ A list of components used within ThunderHenry with a short description of each.
 
 ### Body Prefab Components
 * **`Rigidbody and Capsule Component:`** Required for the character to have Physics, Collision, and be targetable by enemies.
-* **`Character Body:`** The core of a BodyPrefab, this is where you define the character's stats and other necessary components.
+* **`Character Body:`** The core of a BodyPrefab, this is where you define the character's stats and other variables.
 * **`Character Motor:`** Used to control motion of the Body, you can set your character's Mass and Air Control here.
-* **`Character Direction:`** While CharacterMotor is for positioning, `Character Direction` is used for the rotation and turn speed.
+* **`Character Direction:`** While CharacterMotor is for positions, `Character Direction` is used for rotation and turn speed.
 * **`Kinematic Character Motor:`** Provides more in-depth physics and motion.
 * **`Character Network Transform:`** Provides information on player's transform to the network, for positioning in multiplayer.
 * **`Camera Target Params:`** For holding info on how the Camera should behave through a `CharacterCameraParams ScriptableObject`.
