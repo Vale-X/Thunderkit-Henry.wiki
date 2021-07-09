@@ -8,7 +8,7 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Character Direction:`** While CharacterMotor is for positions, `Character Direction` is used for rotation and turn speed.
 * **`Kinematic Character Motor:`** Provides more in-depth physics and motion.
 * **`Character Network Transform:`** Provides information on player's transform to the network, for positioning in multiplayer.
-* **`Camera Target Params:`** For holding info on how the Camera should behave through a `CharacterCameraParams ScriptableObject`.
+* **`Camera Target Params:`** For holding info on how the Camera should behave through a `CharacterCameraParams`.
 * **`Model Locator:`** Provides an easy way to get the `mdlHenry` and `ModelBase` GameObjects through code.
 * **`Input Bank Test:`** Handles input from the player, like keybinds. Also holds information like aiming.
 * **`Health Component:`** Handles damage, healing and other health related effects.
