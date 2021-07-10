@@ -95,7 +95,7 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 ## BuffDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Buffs/ThunderHenryArmorBuff`
 
-BuffDefs do not contain the buffs themselves, but rather are simply 'tags' that can be granted or removed from bodies - it then becomes easy to detect if a body has this 'tag', and apply the intended effect to said body.
+BuffDefs do not contain the buffs themselves, but rather are simply 'tags' that can be granted or removed from bodies - it then becomes easy to detect if a body has this 'tag', and apply the intended effect to said body. ThunderHenry's buff effect can be found within the `Hooks` section of `ThunderHenryPlugin`.
 
 | Variable   | Description                                                                                               |
 |------------|-----------------------------------------------------------------------------------------------------------|
