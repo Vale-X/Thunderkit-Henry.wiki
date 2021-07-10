@@ -1,4 +1,4 @@
-Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are not self-explanatory.
+Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are not self-explanatory. Please keep in mind that a lot of these `ScriptableObjects` have to be added to the `SerializableContentPack` of your mod in order to work correctly, but some Definitions (`UnlockableDefs` and `EntityStateTypes`) are added automatically through code within ThunderHenry.
 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
@@ -86,8 +86,20 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 
 **`Note: Sound setup requires the use of WWise, which has not been setup for ThunderHenry currently. WWise must be installed into unity within a fresh project.`**
 
-`NetworkSoundEventDefs` are simple ScriptableObjects that have the name of a sound effect within. 
+`NetworkSoundEventDefs` are simple ScriptableObjects that have the name of a sound effect within, usually used for EntityStates.
 
 | Variable  | Description                                                   |
 |-----------|---------------------------------------------------------------|
 | EventName | The string name of the sound for this `NetworkSoundEventDef`. |
+
+## BuffDef
+**ThunderHenry example:** `ThunderHenry/Definitions/Buffs/ThunderHenryArmorBuff`
+
+BuffDefs do not contain the buffs themselves, but rather are simply 'tags' that can be granted or removed from bodies - it then becomes easy to detect if a body has this 'tag', and apply the intended effect to said body.
+
+| Variable   | Description                                                                                               |
+|------------|-----------------------------------------------------------------------------------------------------------|
+| BuffColour | If using an icon with white colouration only, you can customise the colour of the `IconSprite` with this. |
+| EliteDef   | If referencing an `EliteDef`, will trigger related elite effects on the Body when the buff is granted.    |
+| IsDebuff   | If enabled, this buff counts towards negative effects for items like Death Mark.                          |
+| StartSfx   | Sound effect that's triggered when the buff is applied.                                                   |
