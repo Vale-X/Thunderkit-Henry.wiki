@@ -3,7 +3,21 @@ Many components have variables called `UnityEvent`, which were difficult to work
 
 [IMAGE HERE, Bandit2ShivProjectile]
 
-The `GlobalEventMethodLibrary` is a ScriptableObject that provides additional functions to UnityEvents, such as Destroying a GameObject or ending a run. There are also specific Event related Components such as `DelayedEvent`, which can be used to delay the activation of something by a certain duration. Keep these in mind when creating Prefabs, as they may help smooth out the creation process.
+| Component                   | Description                                                                                                     |
+|-----------------------------|-----------------------------------------------------------------------------------------------------------------|
+| **Global Event Method Lirary*** | Access to global functions within events. |
+| **Event Functions** | Useful GameObject related functions for use within events. |
+| **Delayed Event** | Activates the `UnityEvent` after a set duration. |
+| **Awake Event** | `UnityEvent` activates on Awake. |
+| **Start Event** | `UnityEvent` activates on Start. |
+| **On Enable Event** | `UnityEvent` activates when component's GameObject is enabled. |
+| **On Disable Event** | `UnityEvent` activates when component's GameObject is disabled. |
+| **Projectile Impace Event Caller ** ||
+| **Bool Event Splitter** | Method should be called manually by another `UnityEvent`, requiring a bool input. Activates `UnityEvent` `True` or `False` depending on bool.|
+| **Event On Body Deaths** | `UnityEvent` activates whenever a character dies. |
+| **On Player Enter Event** | `UnityEvent` activates when player enters a collider with `trigger` set to true.|
+| **On Particle End Event** | `UnityEvent` activates when a Particle of a specified system ends.|
+| **Run Event Flag Response** | Checks if an `EventFlag` is set or not within the `Run.instance` on Awake. UnityEvents for flag `Set` or `Unset` |
 
 ## Contents
 - [Player Body Components](#player-body-components)
@@ -87,6 +101,8 @@ A list of Components useful for Projectiles.
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
 | **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
 | **Projectile Deploy To Owner** | Adds the `Deployable` component of a Projectile to the owner's `DeployableSlot`, if able.  |
+| **Projectile Mage Firewall Walker Controller** | Creates projectile prefabs at a set rate along a line. |
+| **Projectile Grapple Controller** | Grapples the creator to the projectile, allowing swinging. (Loader grapple swing) |
 
 ***Required for a Projectile to function.**
 
@@ -95,6 +111,7 @@ A list of Components useful for Projectiles.
 |------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Projectile Target Component**          | Required by other Target related Components.                                                          |
 | **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
+| **Projectile Sphere Target Finder** | The same as `ProjectileDirecitonalTargetFinder`, but using a Sphere instead of a Cone. |
 | **Projectile Steer Towards Target**      | Turns the projectile towards a target, if any.                                                        |
 | **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
 | **** | |
@@ -110,6 +127,10 @@ A list of Components useful for Projectiles.
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
 | **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
+| **Projectile Funball Behaviour** | An AoE attack after a 'fuse' timer. Used within the Spite artifact. |
+| **Radial Force** | Pulls characters inside and applies damage based on the force. |
+| **Hook Projectile Impact** | Similar to `ProjectileSingleTargetImpact`, but pulls enemies hit by it towards the projectile's owner. |
+
 
 
 # Ghost Components
@@ -122,6 +143,8 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 | **Projectile Ghost Controller*** | All Prefabs that will be used as Projectile Ghosts must have a `ProjectileGhostController`. |
 | **VFX Attributes**               | All GameObjects with visual effects (Particles) must have a `VFXAttributes` component.     |
 | **Detach Particle On Destroy and End Emission** | Disconnects the particle and ends emmission, allowing a particle effect to finish more 'naturally' instead of suddenly disappearing. |
+| **Tether VfX** | Makes the prefab a Tether. Requres an `AnimateShaderAlpha`. |
+| **Tether Vfx Origin** | Creates the specified Tether prefab with a `TetherVfx` and handles it's transform. |
 
 ***Required for a ProjectileGhost to function.**
 
@@ -133,9 +156,16 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
+| **Velocity Random On Start** | Selects a random velocity within a range and cone upon start. |
 | **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
 | **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
+| **MaintainRotation** | Keeps the transform's rotation set to a specified angle. |
+| **QuaternionPID** | Rotation similar to a real life drone - good for floating projectiles or bodies. |
+| **VectorPID** | Motion (such as Torque or Force) similar to a Drone. |
 | **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
 | **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
 | **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Use to make the projectile feel more floaty. |
+| **Disable Collisions Between Colliders** | Disables collision between two groups of colliders on Start. |
+| **Team Filter** | Holder for a TeamIndex, can be used to filter out bodies of a certain type. |
+| **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
