@@ -35,7 +35,7 @@ A list of components used within ThunderHenry with a short description of each.
 | **Skill Locator***               | Contains all of the `GenericSkill` Families for primary, secondary, etc. Also location for Passive skill setting.|
 | **Entity State Machine***       | Each named `EntityStateMachine acts` as a container for `EntityStates` (Skills). `EntityStates` that share the same `EntityStateMachine` can interrupt one another depending on the `EntityStates` `InterruptPriority` variable.                                  |
 | **Generic Skill***              | Skill Family container for use with Skill States. Displays in lobby loadout selection. Usually multiple `GenericSkills`, one for each `SkillFamily` (Primary, Secondary, etc)                          |
-| HenryController            | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
+| **HenryController**            | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
 
 ***Required for a player BodyPrefab to function.**
 
