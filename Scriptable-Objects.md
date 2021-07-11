@@ -3,8 +3,6 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
 ## Contents
-- [Contents](#contents)
-- [Tokens](#tokens)
 - [UnlockableDef](#unlockabledef)
 - [SurvivorDef](#survivordef)
 - [SkinDef](#skindef)
