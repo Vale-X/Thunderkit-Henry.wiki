@@ -42,3 +42,28 @@ A list of components used within ThunderHenry with a short description of each.
 
 **There are other Components that can be attached to the BodyPrefab but are not used in ThunderHenry. Feel free to follow the [Asset Extraction tutorial](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) by Nebby to create a decompiled unity version of Risk Of Rain 2, which will allow you to view all vanilla body prefabs and their components in `Assets/Resources/Prefabs/CharacterBodies`.**
 
+# Projectile Components
+**ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Projectiles/HenryBombProjectile`
+A list of Projectile related components.
+
+### Basic Components
+* **`NetworkIdentity:`** Required for networking/multiplayer related aspects.
+* **`ProjectileController:`** The main Projectile component, contains the Ghost used for projectile visuals.
+* **`ProjectileNetworkTransform:`** Helps transmit the location of the projectile to other network connections.
+* **`TeamFilter:`** For controlling which `team` the projectile is on, for deciding which targets to damage or not.
+* **`Collider:`** Used for basic collision - `SphereCollider` or any other kind of collider can be used.
+* **`Rigidbody:`** 
+* **`ProjectileSimple:`** A simple movement component, travels forwards in a fixed direction.
+* **`ProjectileCharacterController:`** Requires a `CharacterController`, travels forward with terrain collision.
+* **`InterpolatedTransform:`** 'Smooths out' movement for a projectile.
+
+### Targeting Components
+* **`ProjectileTargetComponent:`** Stores a target variable, used by various other components that require a target.
+* **`ProjectileDirectionalTargetFinder:`** 
+
+### Damage Components
+* **`ProjectileDamage:`** Required if you're using an impact of some sort - this is where you set the DamageType.
+* **`ProjectileSingleTargetImpact:`** A simple impact component that damages the first target hit.
+* **`ProjectileImpactExplosion:`** The standard AoE damage component, damages all enemis in a radius on impact.
+* **`ProjectileDamageTrail:`** Attaches a prefab with a `DamageTrail` component, and controls it.
+* **`DamageTrail:`** Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`.
