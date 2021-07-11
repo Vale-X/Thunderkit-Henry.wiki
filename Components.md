@@ -130,6 +130,7 @@ Components that can be used in multiple locations and don't fit in with a set ca
 
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
 | **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
@@ -138,4 +139,3 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
 | **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
 | **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Use to make the projectile feel more floaty. |
-| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. List of maximum Deployables per slot [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
