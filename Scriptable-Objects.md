@@ -47,7 +47,7 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 ## SkillDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Skills/SlashSkillDef`
 
-`SkillDefs` are used to define attributes of a skill on a survivor or other character. The `ActivationState` must be set to a script that inherits from `EntityState` or it's subclasses. Without the use of the [SerializableEntityState Editor script](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#serializableentitystate-editor-script), the ActivationState requires a very specific string in order to work.
+`SkillDefs` are used to define attributes of a skill on a survivor or other character. The `ActivationState` must be set to a script that inherits from `EntityState` or it's subclasses. Without the use of the **[SerializableEntityState Editor script](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#serializableentitystate-editor-script)**, the ActivationState requires a very specific string in order to work.
 
 | Variable               | Description                                                                                                                                                                                                                                               |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -115,3 +115,8 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 | WallCushion            | The distance between the camera and the wall when collision happens. |
 | PivotVerticalOffset    | Offsets the pivot for the camera.                                    |
 | StandardLocalCameraPos | Locally changes the position of the camera.                          |
+
+## ItemDisplayRuleSet
+**ThunderHenry example:** `ThunderHenry/Definitions/idrsThunderHenry`
+
+The intended use it to manually fill in the item display settings. However, since the ThunderHenry project doesn't have access to the item prefabs directly, we must instead use a slightly adapted version of the method from the original Henry. Plug in the `ItemDisplayRuleSet` (which is not in the RoR2 section of the create menu) to the Body `mdl's` `CharacterModel` component. Then, within `ItemDisplays.cs`, you can set the item display settings of each SurvivorDef through a method - using the **[ItemDisplayPlacementHelper](https://thunderstore.io/package/KingEnderBrine/ItemDisplayPlacementHelper/)**.
