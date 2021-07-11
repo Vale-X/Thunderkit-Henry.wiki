@@ -100,7 +100,7 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 | Variable   | Description                                                                                               |
 |------------|-----------------------------------------------------------------------------------------------------------|
 | BuffColour | If using an icon with white colouration only, you can customise the colour of the `IconSprite` with this. |
-| EliteDef   | Associated Elite Def    |
+| EliteDef   | Associated Elite Def, if any.    |
 | IsDebuff   | If enabled, this buff counts towards negative effects for items like Death Mark.                          |
 | StartSfx   | Sound effect that's triggered when the buff is applied.                                                   |
 
