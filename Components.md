@@ -59,10 +59,11 @@ A list of Projectile related components.
 
 ### Targeting Components
 * **`ProjectileTargetComponent:`** Stores a target variable, used by various other components that require a target.
-* **`ProjectileDirectionalTargetFinder:`** 
+* **`ProjectileDirectionalTargetFinder:`** Searches for a target within a cone.
+* **`ProjectileSteerTowardsTarget:`** Turns the projectile towards a target, if any.
 
 ### Damage Components
-* **`ProjectileDamage:`** Required if you're using an impact of some sort - this is where you set the DamageType.
+* **`ProjectileDamage:`** Required if you're dealing damage of some sort - this is where you set the DamageType.
 * **`ProjectileSingleTargetImpact:`** A simple impact component that damages the first target hit.
 * **`ProjectileImpactExplosion:`** The standard AoE damage component, damages all enemis in a radius on impact.
 * **`ProjectileDamageTrail:`** Attaches a prefab with a `DamageTrail` component, and controls it.
