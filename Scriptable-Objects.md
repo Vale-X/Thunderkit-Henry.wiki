@@ -3,12 +3,12 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
 ## Contents
-- [UnlockableDef](#unlockabledef)
 - [SurvivorDef](#survivordef)
 - [SkinDef](#skindef)
 - [SkillDef](#skilldef)
 - [SkillFamily](#skillfamily)
 - [EntityStateConfiguration](#entitystateconfiguration)
+- [UnlockableDef](#unlockabledef)
 - [NetworkSoundEventDef](#networksoundeventdef)
 - [BuffDef](#buffdef)
 - [CharacterCameraParams](#charactercameraparams)
@@ -16,16 +16,6 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 
 ## Tokens
 Tokens are string variables used within ScriptableObjects and other components throughout the game. They are usually used to easily translate the game to other languages, but it's good to use these to both avoid conflicts and have a centrilised location to change them. Tokens must be added to the game through `R2API's` `LanguageAPI`. An example can be seen within `ThunderHenry/Scripts/Tokens.cs`. The tokens must be manually entered into the string token variable, so keep that in mind if you make any changes to Tokens throughout development.
-
-## UnlockableDef
-**ThunderHenry example:** `ThunderHenry/Definitions/Unlockables/Characters.ThunderHenry`
-
-UnlockableDefs are unique in that they require a BaseAchievement and AchievementDef to be associated with them in order to work. The current setup of ThunderHenry allows the easy creation of a new Achievement by duplicating one of the Achievement scripts in `ThunderHenry/Scripts/Achievements` and editing the values accordingly, then creating an UnlockableDef to go with it. The code within ThunderHenry sorts out the rest. The BaseAchievement script contains all the conditions for unlocking the achievement, and the AchievementDef holds the information like tokens and identifiers.
-
-| Variable  | Description                                                                                                                       |
-|-----------|-----------------------------------------------------------------------------------------------------------------------------------|
-| NameToken | Must match the Name Token within the AchievementDef (For ThunderHenry, this is set within the Achievemnt script mentioned above). |
-| Hidden    | Hides the unlockable's achievement from the logbook if true, until unlocked.                                                      |
 
 ## SurvivorDef 
 **ThunderHenry example:** `ThunderHenry/Definitions/ThunderHenryDef` 
@@ -92,6 +82,17 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | TargetType                 | The `AssemblyQualifiedName` is different per dll mod. Make sure `Debug` is enabled within `ThunderHenryPlugin`, then build and run the mod. Within the Debug Log, you will see a print out along the lines of `DEBUG: TypeName print:`. This is what you must have within AssemblyQualifiedName, replacing the state to the desired EntityState for each configuration. |
 | SerialisedFieldsCollection | Each entry is for setting a singular variable: make sure the `FieldName` matches the name of the variable, and you put the appropriate type in either the `StringValue` or `ObjectValue`.                                                                                                                                                               |
+
+## UnlockableDef
+**ThunderHenry example:** `ThunderHenry/Definitions/Unlockables/Characters.ThunderHenry`
+
+UnlockableDefs are unique in that they require a BaseAchievement and AchievementDef to be associated with them in order to work. The current setup of ThunderHenry allows the easy creation of a new Achievement by duplicating one of the Achievement scripts in `ThunderHenry/Scripts/Achievements` and editing the values accordingly, then creating an UnlockableDef to go with it. The code within ThunderHenry sorts out the rest. The BaseAchievement script contains all the conditions for unlocking the achievement, and the AchievementDef holds the information like tokens and identifiers.
+
+| Variable  | Description                                                                                                                       |
+|-----------|-----------------------------------------------------------------------------------------------------------------------------------|
+| NameToken | Must match the Name Token within the AchievementDef (For ThunderHenry, this is set within the Achievemnt script mentioned above). |
+| Hidden    | Hides the unlockable's achievement from the logbook if true, until unlocked.                                                      |
+
 
 ## NetworkSoundEventDef
 **ThunderHenry example:** `ThunderHenry/Definitions/NetworkSounds/nseThunderHenrySwordHit`
