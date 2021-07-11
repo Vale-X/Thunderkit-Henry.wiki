@@ -1,5 +1,5 @@
 # Deployables
-Deployables are a type of GameObject that has the Deployable component attached, and can be in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit.
+Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit.
 
 ***=Do not use this slot, as it is used by an item or equipment.**
 
