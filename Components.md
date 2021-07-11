@@ -36,17 +36,19 @@ A list of components used within ThunderHenry with a short description of each.
 
 ### Body mdl Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody > mdlHenry`
-* **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be the body model.
-* **`Model Skin Controller:`** Holds all SkinDefs relating to the Survivor, including default skin.
-* **`Dynamic Bone:`** Local physics simulation on the character. For Henry, it's the bandana on his head.
-* **`Footstep Handler:`** For the footstep sound and dust effect when walking/running.
-* **`Animation Events:`** Handles triggers within animations, allowing animations to cause sounds or spawn prefabs.
-* **`Ragdoll Controller:`** Settings for when the player Ragdolls (on death). All `Bones` must have RigidBody and Collider.
-* **`Aim Animator:`** Settings for 'Aiming animation', `AimPitch` and `AimYaw` in the `animHenry` controller.
-* **`Model Panel Parameters:`** Holds Camera and Focus offset transforms.
-* **`Hurt Box Group:`** Contains character HurtBoxes - colliders for damage related effects.
-* **`Hit Box Group:`** Contains Hit Boxes for attacks (usaully melee). Size of Hitbox determines area of attack.
-* **`Child Locator:`** Used to locate various parts of the prefab through code.
+| Component              | Description                                                                                        |
+|------------------------|----------------------------------------------------------------------------------------------------|
+| **Character Model**        | Contains renderer info and item display info. Last entry in `BaseRendererInfos` must be the body model. |
+| **Model Skin Controller**  | Holds all `SkinDefs` relating to the Survivor, including default skin.                               |
+| **Dynamic Bone**           | Local physics simulation on the character. For Henry, it's the bandana on his head. GameObjects for local collisions must have `DynamicBoneCollider`                |
+| **Footstep Handler**       | For the footstep sound and dust effect when walking/running.                                       |
+| **Animation Events**       | Handles triggers within animations, allowing animations to cause sounds or spawn prefabs.          |
+| **Ragdoll Controller**     | Settings for when the player Ragdolls (on death). All Bones must have RigidBody and Collider.      |
+| **Aim Animator**           | Settings for 'Aiming animation', `AimPitch` and `AimYaw` layers in the `animHenry` controller.                  |
+| **Model Panel Parameters** | Holds Camera and Focus offset transforms.                                                          |
+| **Hurt Box Group**         | Contains character `HurtBoxes` - colliders for damage related effects.                               |
+| **Hit Box Group**          | Contains `HitBoxes` for attacks (usaully melee). Size of `Hitbox` determines area of attack.          |
+| **Child Locator**          | Used to locate various parts of the prefab through code.                                           |
 
 **There are other Components that can be attached to the BodyPrefab but are not used in ThunderHenry. Feel free to follow the [Asset Extraction tutorial](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) by Nebby to create a decompiled unity version of Risk Of Rain 2, which will allow you to view all vanilla body prefabs and their components in `Assets/Resources/Prefabs/CharacterBodies`.**
 
