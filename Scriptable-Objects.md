@@ -120,3 +120,9 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 **ThunderHenry example:** `ThunderHenry/Definitions/idrsThunderHenry`
 
 The intended use it to manually fill in the item display settings. However, since the ThunderHenry project doesn't have access to the item prefabs directly, we must instead use a slightly adapted version of the method from the original Henry. Plug in the `ItemDisplayRuleSet` (which is not in the RoR2 section of the create menu) to the Body `mdl's` `CharacterModel` component. Then, within `ItemDisplays.cs`, you can set the item display settings of each SurvivorDef through a method - using the **[ItemDisplayPlacementHelper](https://thunderstore.io/package/KingEnderBrine/ItemDisplayPlacementHelper/)**.
+
+| Variable                 | Description                                                                                    |
+|--------------------------|------------------------------------------------------------------------------------------------|
+| NamedItemRuleGroups      | Uses an Item name as reference for setting the item display.                                   |
+| NamedEquipmentRuleGroups | Uses an Equipment name as reference for setting the item display.                              |
+| KeyAssetRuleGroups       | Uses a direct object as reference for setting the item display. This is used for ThunderHenry. |
