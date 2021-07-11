@@ -57,28 +57,31 @@ A list of components used within ThunderHenry with a short description of each.
 A list of Projectile related components.
 
 ### Basic Components
-* **`NetworkIdentity:`** Required for networking/multiplayer related aspects.
-* **`ProjectileController:`** The main Projectile component, contains the Ghost used for projectile visuals.
-* **`ProjectileNetworkTransform:`** Helps transmit the location of the projectile to other network connections.
-* **`TeamFilter:`** For controlling which `team` the projectile is on, for deciding which targets to damage or not.
-* **`Collider:`** Used for basic collision - `SphereCollider` or any other kind of collider can be used.
-* **`HitBoxGroup:`** Alternative to a collider, uses a GameObject to control the collision detection.
-* **`Rigidbody:`** Required if a projectile has any form of movement.
-* **`ProjectileSimple:`** A simple movement component, travels forwards in a fixed direction.
-* **`ProjectileCharacterController:`** Requires a `CharacterController`, travels forward with terrain collision.
-* **`InterpolatedTransform:`** 'Smooths out' movement for a projectile.
-* **`ProjectileStickOnimpact:`** Attaches a projectile to whatever it hits. Has an `Event` upon sticking.
-* **`ApplyTorqueOnStart:`** Spins the projectile on creation.
+| Component                           | Description                                                                                   |
+|-------------------------------------|-----------------------------------------------------------------------------------------------|
+| **Projectile Controller**           | The main Projectile component, contains the Ghost used for projectile visuals.                |
+| **Network Identity**                | Required for networking/multiplayer related aspects.                                          |
+| **Projectile Network transform**    | Helps transmit the location of the projectile to other network connections.                   |
+| **Team Filter**                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
+| **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
+| **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
+| **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                      |
+| **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
+| **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                                  |
 
 ### Target Components
-* **`ProjectileTargetComponent:`** Required by other Target related Components.
-* **`ProjectileDirectionalTargetFinder:`** Searches for a target within a cone.
-* **`ProjectileSteerTowardsTarget:`** Turns the projectile towards a target, if any.
-* **`MissileController:`** Requires a `QuaternionPID` component, makes the projectile travel like a Missile.
+| Component                                | Description                                                                                           |
+|------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Projectile Target Component**          | Required by other Target related Components.                                                          |
+| **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
+| **Projectile Steer Towards Target**      | Turns the projectile towards a target, if any.                                                        |
+| **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
 
 ### Damage Components
-* **`ProjectileDamage:`** Required if you're dealing damage of some sort - this is where you set the DamageType.
-* **`ProjectileSingleTargetImpact:`** A simple impact component that damages the first target hit.
-* **`ProjectileImpactExplosion:`** The standard AoE damage component, damages all enemis in a radius on impact.
-* **`ProjectileDamageTrail:`** Attaches a prefab with a `DamageTrail` component, and controls it.
-* **`DamageTrail:`** Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`.
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Projectile Damage**               | Required if you're dealing damage of some sort - this is where you set the DamageType.     |
+| **Projectile Single Target Impact** | A simple impact component that damages the first target hit.                               |
+| **Projectile Impact Explosion**     | The standard AoE damage component, damages all enemis in a radius on impact.               |
+| **Projectile Damage Trail**         | Attaches a prefab with a `DamageTrail` component, and controls it.                         |
+| **Damage Trail**                    | Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`. |
