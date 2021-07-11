@@ -1,3 +1,16 @@
+## Contents
+- [Unity Events](#unity-events)
+- [Player Body Components](#player-body-components)
+    + [Body Prefab Components](#body-prefab-components)
+    + [Body mdl Components](#body-mdl-components)
+- [Projectile Components](#projectile-components)
+    + [Basic Components](#basic-components)
+    + [Target Components](#target-components)
+    + [Damage Components](#damage-components)
+    + [Misc Components](#misc-components)
+- [Ghost Components](#ghost-components)
+- [Miscellaneous Components](#miscellaneous-components)
+
 # UnityEvents
 Many components have variables called `UnityEvent`, which were difficult to work with before ThunderKit. `UnityEvents` are effectively custom commands that are triggered upon the activation of said UnityEvent. These commands can range from the activation of a GameObject, to the calling of a method within another component and more. They are extremely versatile, and should be kept in mind when working with things like Projectiles. 
 
@@ -18,18 +31,6 @@ Many components have variables called `UnityEvent`, which were difficult to work
 | **On Player Enter Event** | `UnityEvent` activates when player enters a collider with `trigger` set to true.|
 | **On Particle End Event** | `UnityEvent` activates when a Particle of a specified system ends.|
 | **Run Event Flag Response** | Checks if an `EventFlag` is set or not within the `Run.instance` on Awake. UnityEvents for flag `Set` or `Unset` |
-
-## Contents
-- [Player Body Components](#player-body-components)
-    + [Body Prefab Components](#body-prefab-components)
-    + [Body mdl Components](#body-mdl-components)
-- [Projectile Components](#projectile-components)
-    + [Basic Components](#basic-components)
-    + [Target Components](#target-components)
-    + [Damage Components](#damage-components)
-    + [Misc Components](#misc-components)
-- [Ghost Components](#ghost-components)
-- [Miscellaneous Components](#miscellaneous-components)
 
 # Player Body Components
 A list of components used within ThunderHenry with a short description of each. Not all components are required for AI controlled BodyPrefabs, but *are* required for player BodyPrefabs.
