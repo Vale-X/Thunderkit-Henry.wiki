@@ -5,12 +5,12 @@ Deployables are a type of GameObject that has the Deployable component attached,
 
 | DeployableSlot                   | Limit                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
-| **EngiMine**             | Secondary maximum stock count. Otherwise, 4.  |     
+| **EngiMine**             | Secondary max stock. Otherwise, 4.  |     
 | **EngiTurret** | 2. |
 | **BeetleGuardAlly*** | Number of `Queen's Gland` items you have. Doubled by Swarm Artifact. |
 | **EngiBubbleShield** | 1. |
 | **LoaderPylon** | 3. |
-| **EngiSpiderMine** | Secondary maximum stock count. Otherwise, 4. |
+| **EngiSpiderMine** | Secondary max stock. Otherwise, 4. |
 | **RoboBallMini*** | 3. Used by the `Defensive Microbots` item.|
 | **ParentPodAlly*** | Number of `Ancestral Incubator` items you have. Doubled by Swarm Artifact. |
 | **PowerWard*** | 1. Used by the `Mercurial Rachis` lunar item. |
