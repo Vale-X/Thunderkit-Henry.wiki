@@ -5,6 +5,11 @@ Many components have variables called `UnityEvent`, which were difficult to work
 
 The `GlobalEventMethodLibrary` is a ScriptableObject that provides additional functions to UnityEvents, such as Destroying a GameObject or ending a run. There are also specific Event related Components such as `DelayedEvent`, which can be used to delay the activation of something by a certain duration. Keep these in mind when creating Prefabs, as they may help smooth out the creation process.
 
+## Contents
+[Player Body Components](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components#player-body-components)  
+[Projectile Components](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components#projectile-components)  
+[Projectile Ghost Components](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components#ghost-components)  
+
 # Player Body Components
 A list of components used within ThunderHenry with a short description of each. Not all components are required for AI controlled BodyPrefabs, but *are* required for player BodyPrefabs.
 
