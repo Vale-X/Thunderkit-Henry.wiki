@@ -3,10 +3,10 @@ Many components have variables called `UnityEvent`, which were difficult to work
 
 [IMAGE HERE, Bandit2ShivProjectile]
 
-There are also specific Event related Components such as `DelayedEvent`, which can be used to delay the activation of something by a certain duration. Keep these in mind when creating Prefabs, as they may help smooth out the creation process.
+The `GlobalEventMethodLibrary` is a ScriptableObject that provides additional functions to UnityEvents, such as Destroying a GameObject or ending a run. There are also specific Event related Components such as `DelayedEvent`, which can be used to delay the activation of something by a certain duration. Keep these in mind when creating Prefabs, as they may help smooth out the creation process.
 
-# Body Components
-A list of components used within ThunderHenry with a short description of each.
+# Player Body Components
+A list of components used within ThunderHenry with a short description of each. Components are specifically for Survivors, and not necessarily required for AI controller `BodyPrefabs`.
 
 ### Body Prefab Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody`
@@ -37,7 +37,7 @@ A list of components used within ThunderHenry with a short description of each.
 | **Generic Skill***              | Skill Family container for use with Skill States. Displays in lobby loadout selection. Usually multiple `GenericSkills`, one for each `SkillFamily` (Primary, Secondary, etc)                          |
 | **HenryController**            | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
 
-***Required for a player BodyPrefab to function.**
+***Required for a player `BodyPrefab` to function.**
 
 
 ### Body mdl Components
@@ -56,7 +56,7 @@ A list of components used within ThunderHenry with a short description of each.
 | **Hit Box Group***          | Contains `HitBoxes` for attacks (usaully melee). Size of `Hitbox` determines area of attack.          |
 | **Child Locator***          | Used to locate various parts of the prefab through code.                                           |
 
-***Required for a player BodyPrefab to function.**
+***Required for a player `BodyPrefab` to function.**
 
 # Projectile Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Projectiles/HenryBombProjectile`  
@@ -72,10 +72,9 @@ A list of Components useful for Projectiles.
 | **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
-| **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                      |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
-| **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                                  |
-| **** | |
+| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. |
+| **Projectile Deploy To Owner** | Adds the Deployable to the owner's `DeployableSlot`. Will fail if said `DeployableSlot` is full. [List of maximum Deployables per slot here](). |
 
 ***Required for a Projectile to function.**
 
@@ -98,6 +97,20 @@ A list of Components useful for Projectiles.
 | **Damage Trail**                    | Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`. |
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
+| **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
+
+### Misc Components
+Components that are useful for Projectiles, but can be used elsewhere aswell.
+
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
+| **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
+| **Align To Normal** | Aligns the porjectile the angle of the ground below the projectile. |
+| **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
+| **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
+| **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
+
 
 # Ghost Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Ghosts/HenryBombGhost`
