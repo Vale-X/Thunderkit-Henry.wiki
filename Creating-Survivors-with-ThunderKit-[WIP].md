@@ -1,5 +1,5 @@
 # Introduction
-**This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised (This tutorial will not cover topics that the [original HenryTutorial](https://github.com/ArcPh1r3/HenryTutorial)) covers.**
+**This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised (I recommend that you check out the [original HenryTutorial](https://github.com/ArcPh1r3/HenryTutorial)) as well.**
 
 This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the **[ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry)** by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
 
@@ -18,7 +18,7 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
-### Prefabs/Components
+### Body Prefabs/Components
 `ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. See **[Body Components for a descriptive list](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components)** of what each component within ThunderHenryBody does. Other prefabs, such as for projectiles, visual effects, and others, also need to be given the correct components in order to function.
 
 **Important Note: While working with RoR2 Components, you may see much more variables within than expected. Most of these are private variables that are set by the component itself, and do not need to be set within Unity.**
@@ -27,3 +27,6 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 Along with full prefabs, a feature that was not available previously is the use of `ScriptableObjects`. These are creatable assets that contain code and variables. `ScriptableObjects`  (Such as SkillDefs) were previously created within c# code, but through the use of Thunderkit, you can instead create them directly within Unity. An example of this would be `ThunderHenryDef` within `ThunderHenry/Definitions'; simply including this within the `SerializableContentPack` will add the survivor to the lobby survivor menu.
 
 The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's **[Scriptable Objects and Definitions here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects)**.
+
+### Projectiles/VFX
+Much like Body Prefabs, the components usually added or set up through code within the original Henry must be directly added to the prefabs within Unity. The visuals for a projectile (the Ghost) are usually seperate from the main projectile prefab, due to the fact that said ghost may be swapped out within `SkinDefs`. Some Projectiles (such as the Beetle Queen's Acid attack) have the visual effects within the Projectile instead of the ProjectileGhost. `ThunderHenry/HenryAssets/Prefabs/Projectiles` contains an example projectile, the `HenryBombProjectile`. It contains the components necessary for the bomb, but there are many different components you can add to a projectile, a list of some can be found within 
