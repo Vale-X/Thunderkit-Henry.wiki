@@ -1,6 +1,8 @@
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and can be in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit.
 
+***Do not use this slot, as it is used by an item or equipment.**
+
 | DeployableSlot                   | Limit                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
 | **EngiMine**             | Secondary maximum stock count. Otherwise, 4.  |     
@@ -12,12 +14,12 @@ Deployables are a type of GameObject that has the Deployable component attached,
 | **RoboBallMini*** | 3. Used by the `Defensive Microbots` item.|
 | **ParentPodAlly*** | Number of `Ancestral Incubator` items you have. Doubled by Swarm Artifact. |
 | **PowerWard*** | 1. Used by the `Mercurial Rachis` lunar item. |
-| **CrippleWard** | 5. Used by the `Effigy Of Grief` lunar item.|
+| **CrippleWard*** | 5. Used by the `Effigy Of Grief` lunar item.|
 | **DeathProjectile*** | 3. Used by the `Forgive Me Please` equipment. |
 | **RoboBallRedBuddy** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
 | **RoboBallRedBuddy** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
 
-***Do not use this slot, as it is used by an item or equipment.**
+
 
 # Editor Addons
 A list of various editor utilities included within the ThunderHenry project and a short explanation of their use.
