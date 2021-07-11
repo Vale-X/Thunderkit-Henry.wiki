@@ -2,6 +2,7 @@
 A list of components used within ThunderHenry with a short description of each.
 
 ### Body Prefab Components
+**ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody`
 * **`Rigidbody and Capsule Component:`** Required for the character to have Physics, Collision, and be targetable by enemies.
 * **`Character Body:`** The core of a BodyPrefab, this is where you define the character's stats and other variables.
 * **`Character Motor:`** Used to control motion of the Body, you can set your character's Mass and Air Control here.
@@ -26,6 +27,7 @@ A list of components used within ThunderHenry with a short description of each.
 * **`Henry Controller:`** A custom component (`HenryController.cs` in `Scripts/Components`) for handling extra visuals.
 
 ### Body mdl Components
+**ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody > mdlHenry`
 * **`Character Model:`** Contains renderer info and item display info. Last BaseRendererInfos entry must be the body model.
 * **`Model Skin Controller:`** Holds all SkinDefs relating to the Survivor, including default skin.
 * **`Dynamic Bone:`** Local physics simulation on the character. For Henry, it's the bandana on his head.
