@@ -73,8 +73,6 @@ A list of Components useful for Projectiles.
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
-| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. |
-| **Projectile Deploy To Owner** | Adds the Deployable to the owner's `DeployableSlot`, if able. [List of maximum Deployables per slot here](). |
 
 ***Required for a Projectile to function.**
 
@@ -110,6 +108,8 @@ Components that are useful for Projectiles, but can be used elsewhere aswell.
 | **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
 | **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
+| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. |
+| **Projectile Deploy To Owner** | Adds the `Deployable` to the owner's `DeployableSlot`, if able. [List of maximum Deployables per slot here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). **Use R2API's `DeployableAPI` to add a custom Deployable slot.** |
 
 
 # Ghost Components
