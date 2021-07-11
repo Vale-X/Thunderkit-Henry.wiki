@@ -15,6 +15,7 @@ The `GlobalEventMethodLibrary` is a ScriptableObject that provides additional fu
     + [Damage Components](#damage-components)
     + [Misc Components](#misc-components)
 - [Ghost Components](#ghost-components)
+- [Miscellaneous Components](#miscellaneous-components)
 
 # Player Body Components
 A list of components used within ThunderHenry with a short description of each. Not all components are required for AI controlled BodyPrefabs, but *are* required for player BodyPrefabs.
@@ -74,7 +75,7 @@ A list of components used within ThunderHenry with a short description of each. 
 
 A list of Components useful for Projectiles.
 
-### Basic Components
+### General Components
 | Component                           | Description                                                                                   |
 |-------------------------------------|-----------------------------------------------------------------------------------------------|
 | **Projectile Controller***           | The main Projectile component, contains the Ghost used for projectile visuals.                |
@@ -84,6 +85,8 @@ A list of Components useful for Projectiles.
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
+| **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
+| **Projectile Deploy To Owner** | Adds the `Deployable` component of a Projectile to the owner's `DeployableSlot`, if able.  |
 
 ***Required for a Projectile to function.**
 
@@ -108,23 +111,6 @@ A list of Components useful for Projectiles.
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
 | **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
 
-### Misc Components
-Components that are useful for Projectiles, but do not fit into other categories or can be used elsewhere.
-
-| Component                           | Description                                                                                |
-|-------------------------------------|--------------------------------------------------------------------------------------------|
-| **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
-| **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
-| **Align To Normal** | Aligns the porjectile the angle of the ground below the projectile. |
-| **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
-| **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
-| **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
-| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on components with lots of children, or have the Blink Frequency too high. |
-| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Use to make the projectile feel more floaty. |
-| **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
-| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. |
-| **Projectile Deploy To Owner** | Adds the `Deployable` to the owner's `DeployableSlot`, if able. List of maximum Deployables per slot [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). ***Use R2API's `DeployableAPI` to add a custom Deployable slot.*** |
-
 
 # Ghost Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Ghosts/HenryBombGhost`
@@ -138,3 +124,18 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 | **Detach Particle On Destroy and End Emission** | Disconnects the particle and ends emmission, allowing a particle effect to finish more 'naturally' instead of suddenly disappearing. |
 
 ***Required for a ProjectileGhost to function.**
+
+# Miscellaneous Components
+Components that can be used in multiple locations and don't fit in with a set category..
+
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
+| **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
+| **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
+| **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
+| **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
+| **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
+| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
+| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Use to make the projectile feel more floaty. |
+| **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. List of maximum Deployables per slot [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
