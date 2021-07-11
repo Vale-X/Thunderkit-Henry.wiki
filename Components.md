@@ -10,64 +10,74 @@ A list of components used within ThunderHenry with a short description of each.
 
 ### Body Prefab Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody`
+
+**There are other Components that can be attached to the BodyPrefab but are not used in ThunderHenry. Feel free to follow the [Asset Extraction tutorial](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) by Nebby to create a decompiled unity version of Risk Of Rain 2, which will allow you to view all vanilla body prefabs and their components in `Assets/Resources/Prefabs/CharacterBodies`.**
+
 | Component                   | Description                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
-| **Character Body**             | The core of a BodyPrefab, this is where you define the character's stats and other variables.                   |
-| **Character Motor**           | Used to control motion of the Body, you can set your character's Mass and Air Control here.                     |
-| **Character Direction**        | While CharacterMotor is for positions, `CharacterDirection` is used for rotation and turn speed.                |
-| **Kinematic Character Motor**   | Provides more in-depth physics and motion.                                                                      |
-| **Character Network Transform** | Provides information on player's transform to the network, for positioning in multiplayer.                      |
-| **Camera Target Params**        | For holding info on how the Camera should behave through a `CharacterCameraParams`.                             |
-| **Model Locator**               | Provides an easy way to get the `mdlHenry` and `ModelBase` GameObject through code.                             |
-| **Input Bank Test**            | Handles input from the player, like keybinds. Also holds information like aiming.                               |
-| **Health Component**            | Handles damage, healing and other health related effects.                                                       |
-| **Team Component**             | Set the 'Team' of a player, for handling AI interactions and friendly fire.                                     |
-| **Equipment Slot**             | Holds the Equipment the player picks up, and handles equipment related code.                                    |
-| **Interaction Driver**         | Handles player Interaction input with items and interactibles (like portals, newt altars, etc).                 |
-| **Interactor**               | Handles radius and interaction targeting. Also calls the interaction with the target itself.                    |
-| **Set State On Hurt**          | Handles character states when receiving damage (freeze, stun, etc).                                             |
-| **Character Death Behaviour**  | Controls what happens on Death. `DeathState` should be used to enable Ragdoll.                                  |
-| **Network State Machine**      | Handles State Machines on the character in relation to the network.                                             |
-| **Sfx Locator**                 | Holds sound strings for death, landing, etc.                                                                    |
-| **Skill Locator**               | Contains all of the `GenericSkill` Families for primary, secondary, etc. Also location for Passive skill setting.|
-| **Entity State Machine**       | Each named `EntityStateMachine acts` as a 'holder' for `EntityStates` (Skills).                                 |
-| **Generic Skill**              | Skill Family container for use with Skill States. Displays in lobby loadout selection.                          |
-| **HenryController**             | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
+| **Character Body***             | The core of a BodyPrefab, this is where you define the character's stats and other variables.                   |
+| **Character Motor***           | Used to control motion of the Body, you can set your character's Mass and Air Control here.                     |
+| **Character Direction***        | While CharacterMotor is for positions, `CharacterDirection` is used for rotation and turn speed.                |
+| **Kinematic Character Motor***   | Provides more in-depth physics and motion.                                                                      |
+| **Character Network Transform*** | Provides information on player's transform to the network, for positioning in multiplayer.                      |
+| **Camera Target Params***        | For holding info on how the Camera should behave through a `CharacterCameraParams`.                             |
+| **Model Locator***               | Provides an easy way to get the `mdlHenry` and `ModelBase` GameObject through code.                             |
+| **Input Bank Test***            | Handles input from the player, like keybinds. Also holds information like aiming.                               |
+| **Health Component***            | Handles damage, healing and other health related effects.                                                       |
+| **Team Component***             | Set the 'Team' of a player, for handling AI interactions and friendly fire.                                     |
+| **Equipment Slot***             | Holds the Equipment the player picks up, and handles equipment related code.                                    |
+| **Interaction Driver***         | Handles player Interaction input with items and interactibles (like portals, newt altars, etc).                 |
+| **Interactor***               | Handles radius and interaction targeting. Also calls the interaction with the target itself.                    |
+| **Set State On Hurt***          | Handles character states when receiving damage (freeze, stun, etc).                                             |
+| **Character Death Behaviour***  | Controls what happens on Death. `DeathState` should be used to enable Ragdoll.                                  |
+| **Network State Machine***      | Handles State Machines on the character in relation to the network.                                             |
+| **Sfx Locator***                 | Holds sound strings for death, landing, etc.                                                                    |
+| **Skill Locator***               | Contains all of the `GenericSkill` Families for primary, secondary, etc. Also location for Passive skill setting.|
+| **Entity State Machine***       | Each named `EntityStateMachine acts` as a container for `EntityStates` (Skills). `EntityStates` that share the same `EntityStateMachine` can interrupt one another depending on the `EntityStates` `InterruptPriority` variable.                                  |
+| **Generic Skill***              | Skill Family container for use with Skill States. Displays in lobby loadout selection. Usually multiple `GenericSkills`, one for each `SkillFamily` (Primary, Secondary, etc)                          |
+| HenryController            | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
+
+***Required for a player BodyPrefab to function.**
+
 
 ### Body mdl Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody > mdlHenry`
 | Component              | Description                                                                                        |
 |------------------------|----------------------------------------------------------------------------------------------------|
-| **Character Model**        | Contains renderer info and item display info. Last entry in `BaseRendererInfos` must be the body model. |
-| **Model Skin Controller**  | Holds all `SkinDefs` relating to the Survivor, including default skin.                               |
-| **Dynamic Bone**           | Local physics simulation on the character. For Henry, it's the bandana on his head. GameObjects for local collisions must have `DynamicBoneCollider`                |
-| **Footstep Handler**       | For the footstep sound and dust effect when walking/running.                                       |
-| **Animation Events**       | Handles triggers within animations, allowing animations to cause sounds or spawn prefabs.          |
-| **Ragdoll Controller**     | Settings for when the player Ragdolls (on death). All Bones must have RigidBody and Collider.      |
-| **Aim Animator**           | Settings for 'Aiming animation', `AimPitch` and `AimYaw` layers in the `animHenry` controller.                  |
-| **Model Panel Parameters** | Holds Camera and Focus offset transforms.                                                          |
-| **Hurt Box Group**         | Contains character `HurtBoxes` - colliders for damage related effects.                               |
-| **Hit Box Group**          | Contains `HitBoxes` for attacks (usaully melee). Size of `Hitbox` determines area of attack.          |
-| **Child Locator**          | Used to locate various parts of the prefab through code.                                           |
+| **Character Model***        | Contains renderer info and item display info. Last entry in `BaseRendererInfos` must be the body model. |
+| **Model Skin Controller***  | Holds all `SkinDefs` relating to the Survivor, including default skin.                               |
+| **Dynamic Bone***           | Local physics simulation on the character. For Henry, it's the bandana on his head. GameObjects for local collisions must have `DynamicBoneCollider`                |
+| **Footstep Handler***       | For the footstep sound and dust effect when walking/running.                                       |
+| **Animation Events***       | Handles triggers within animations, allowing animations to cause sounds or spawn prefabs.          |
+| **Ragdoll Controller***     | Settings for when the player Ragdolls (on death). All Bones must have RigidBody and Collider.      |
+| **Aim Animator***           | Settings for 'Aiming animation', `AimPitch` and `AimYaw` layers in the `animHenry` controller.                  |
+| **Model Panel Parameters*** | Holds Camera and Focus offset transforms.                                                          |
+| **Hurt Box Group***         | Contains character `HurtBoxes` - colliders for damage related effects.                               |
+| **Hit Box Group***          | Contains `HitBoxes` for attacks (usaully melee). Size of `Hitbox` determines area of attack.          |
+| **Child Locator***          | Used to locate various parts of the prefab through code.                                           |
 
-**There are other Components that can be attached to the BodyPrefab but are not used in ThunderHenry. Feel free to follow the [Asset Extraction tutorial](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) by Nebby to create a decompiled unity version of Risk Of Rain 2, which will allow you to view all vanilla body prefabs and their components in `Assets/Resources/Prefabs/CharacterBodies`.**
+***Required for a player BodyPrefab to function.**
 
 # Projectile Components
-**ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Projectiles/HenryBombProjectile`
-A list of Projectile related components.
+**ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Projectiles/HenryBombProjectile`  
+
+A list of Components useful for Projectiles.
 
 ### Basic Components
 | Component                           | Description                                                                                   |
 |-------------------------------------|-----------------------------------------------------------------------------------------------|
-| **Projectile Controller**           | The main Projectile component, contains the Ghost used for projectile visuals.                |
-| **Network Identity**                | Required for networking/multiplayer related aspects.                                          |
-| **Projectile Network transform**    | Helps transmit the location of the projectile to other network connections.                   |
-| **Team Filter**                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
+| **Projectile Controller***           | The main Projectile component, contains the Ghost used for projectile visuals.                |
+| **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
+| **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
+| **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                      |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                                  |
+| **** | |
+
+***Required for a Projectile to function.**
 
 ### Target Components
 | Component                                | Description                                                                                           |
@@ -76,6 +86,7 @@ A list of Projectile related components.
 | **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
 | **Projectile Steer Towards Target**      | Turns the projectile towards a target, if any.                                                        |
 | **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
+| **** | |
 
 ### Damage Components
 | Component                           | Description                                                                                |
@@ -85,3 +96,18 @@ A list of Projectile related components.
 | **Projectile Impact Explosion**     | The standard AoE damage component, damages all enemis in a radius on impact.               |
 | **Projectile Damage Trail**         | Attaches a prefab with a `DamageTrail` component, and controls it.                         |
 | **Damage Trail**                    | Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`. |
+| **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
+| **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
+
+# Ghost Components
+**ThunderHenry Example:** `ThunderHenry/HenryAssets/Prefabs/Ghosts/HenryBombGhost`
+
+Components relating to the Projectile Ghost, the visual aspect of a Projectile. They usually have no gameplay related components, and instead represent the visuals of a projectile.
+
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Projectile Ghost Controller*** | All Prefabs that will be used as Projectile Ghosts must have a `ProjectileGhostController`. |
+| **VFX Attributes**               | All GameObjects with visual effects (Particles) must have a `VFXAttributes` component.     |
+| **Detach Particle On Destroy and End Emission** | Disconnects the particle and ends emmission, allowing a particle effect to finish more 'naturally' instead of suddenly disappearing. |
+
+***Required for a ProjectileGhost to function.**
