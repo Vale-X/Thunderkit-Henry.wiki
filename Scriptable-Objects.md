@@ -8,8 +8,8 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 - [SkillDef](#skilldef)
 - [SkillFamily](#skillfamily)
 - [EntityStateConfiguration](#entitystateconfiguration)
-- [UnlockableDef](#unlockabledef)
 - [NetworkSoundEventDef](#networksoundeventdef)
+- [UnlockableDef](#unlockabledef)
 - [BuffDef](#buffdef)
 - [CharacterCameraParams](#charactercameraparams)
 - [ItemDisplayRuleSet](#itemdisplayruleset)  
@@ -83,6 +83,17 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 | TargetType                 | The `AssemblyQualifiedName` is different per dll mod. Make sure `Debug` is enabled within `ThunderHenryPlugin`, then build and run the mod. Within the Debug Log, you will see a print out along the lines of `DEBUG: TypeName print:`. This is what you must have within AssemblyQualifiedName, replacing the state to the desired EntityState for each configuration. |
 | SerialisedFieldsCollection | Each entry is for setting a singular variable: make sure the `FieldName` matches the name of the variable, and you put the appropriate type in either the `StringValue` or `ObjectValue`.                                                                                                                                                               |
 
+## NetworkSoundEventDef
+**ThunderHenry example:** `ThunderHenry/Definitions/NetworkSounds/nseThunderHenrySwordHit`
+
+**`Note: Sound setup requires the use of WWise, which has not been setup for ThunderHenry currently. WWise must be installed into unity within a fresh project.`**
+
+`NetworkSoundEventDefs` are simple ScriptableObjects that have the name of a sound effect within, usually used for EntityStates.
+
+| Variable  | Description                                                   |
+|-----------|---------------------------------------------------------------|
+| EventName | The string name of the sound for this `NetworkSoundEventDef`. |
+
 ## UnlockableDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Unlockables/Characters.ThunderHenry`
 
@@ -94,16 +105,6 @@ UnlockableDefs are unique in that they require a BaseAchievement and Achievement
 | Hidden    | Hides the unlockable's achievement from the logbook if true, until unlocked.                                                      |
 
 
-## NetworkSoundEventDef
-**ThunderHenry example:** `ThunderHenry/Definitions/NetworkSounds/nseThunderHenrySwordHit`
-
-**`Note: Sound setup requires the use of WWise, which has not been setup for ThunderHenry currently. WWise must be installed into unity within a fresh project.`**
-
-`NetworkSoundEventDefs` are simple ScriptableObjects that have the name of a sound effect within, usually used for EntityStates.
-
-| Variable  | Description                                                   |
-|-----------|---------------------------------------------------------------|
-| EventName | The string name of the sound for this `NetworkSoundEventDef`. |
 
 ## BuffDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Buffs/ThunderHenryArmorBuff`
