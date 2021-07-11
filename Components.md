@@ -74,7 +74,7 @@ A list of Components useful for Projectiles.
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
 | **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. |
-| **Projectile Deploy To Owner** | Adds the Deployable to the owner's `DeployableSlot`. Will fail if said `DeployableSlot` is full. [List of maximum Deployables per slot here](). |
+| **Projectile Deploy To Owner** | Adds the Deployable to the owner's `DeployableSlot`, if able. [List of maximum Deployables per slot here](). |
 
 ***Required for a Projectile to function.**
 
