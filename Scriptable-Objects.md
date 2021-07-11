@@ -95,7 +95,7 @@ In order to set up and use an `EntityStateConfiguration`, two things are require
 ## BuffDef
 **ThunderHenry example:** `ThunderHenry/Definitions/Buffs/ThunderHenryArmorBuff`
 
-BuffDefs do not contain the buffs themselves, but rather are simply 'tags' that can be granted or removed from bodies - it then becomes easy to detect if a body has this 'tag', and apply the intended effect to said body. ThunderHenry's buff effect can be found within the `Hooks` section of `ThunderHenryPlugin`.
+`BuffDefs` do not contain the buffs themselves, but rather are simply 'tags' that can be granted or removed from bodies - it then becomes easy to detect if a body has this 'tag', and apply the intended effect to said body. ThunderHenry's buff effect can be found within the `Hooks` section of `ThunderHenryPlugin`.
 
 | Variable   | Description                                                                                               |
 |------------|-----------------------------------------------------------------------------------------------------------|
@@ -103,3 +103,15 @@ BuffDefs do not contain the buffs themselves, but rather are simply 'tags' that 
 | EliteDef   | If referencing an `EliteDef`, will trigger related elite effects on the Body when the buff is granted.    |
 | IsDebuff   | If enabled, this buff counts towards negative effects for items like Death Mark.                          |
 | StartSfx   | Sound effect that's triggered when the buff is applied.                                                   |
+
+## CharacterCameraParams
+**ThunderHenry example:** `ThunderHenry/Definitions/ccpThunderHenry`
+
+`CharacterCameraParams` are the settings for the survivor's camera.
+
+| Variable               | Description                                                          |
+|------------------------|----------------------------------------------------------------------|
+| Pitch                  | Set the minimum and maximum of how much you can look up/down.        |
+| WallCushion            | The distance between the camera and the wall when collision happens. |
+| PivotVerticalOffset    | Offsets the pivot for the camera.                                    |
+| StandardLocalCameraPos | Locally changes the position of the camera.                          |
