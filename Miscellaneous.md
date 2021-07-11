@@ -13,6 +13,7 @@ Deployables are a type of GameObject that has the Deployable component attached,
 | **EngiSpiderMine** | Secondary max stock. Otherwise, 4. |
 | **RoboBallMini*** | 3. Used by the `Defensive Microbots` item.|
 | **ParentPodAlly*** | Number of `Ancestral Incubator` items you have. Doubled by Swarm Artifact. |
+| **ParentAlly*** | Number of `Ancestral Incubator` items you have. Doubled by Swarm Artifact. |
 | **PowerWard*** | 1. Used by the `Mercurial Rachis` lunar item. |
 | **CrippleWard*** | 5. Used by the `Effigy Of Grief` lunar item.|
 | **DeathProjectile*** | 3. Used by the `Forgive Me Please` equipment. |
