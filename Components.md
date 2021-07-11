@@ -20,7 +20,7 @@ The `ScriptableObject` [`GlobalEventMethodLibrary`]() can be created within a pr
 
 | Component                   | Description                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
-| **Event Functions** | Useful GameObject related functions for use within events. |
+| **Event Functions** | Extremely useful GameObject related functions that can be activated by other `UnityEvents`. |
 | **Delayed Event** | Activates the `UnityEvent` after a set duration. |
 | **Awake Event** | `UnityEvent` activates on Awake. |
 | **Start Event** | `UnityEvent` activates on Start. |
