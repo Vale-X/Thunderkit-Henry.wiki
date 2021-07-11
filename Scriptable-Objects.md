@@ -3,16 +3,18 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 `Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
 
 ## Contents
-1. [UnlockableDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#unlockabledef)  
-2. [SurvivorDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#survivordef)  
-3. [SkinDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#skindef)  
-4. [SkillDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#skilldef)  
-5. [SkillFamily](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#skillfamily)  
-6. [EntityStateConfiguration](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#entitystateconfiguration)  
-7. [NetworkSoundEventDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#networksoundeventdef)  
-8. [BuffDef](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#buffdef)  
-9. [CharacterCameraParams](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#charactercameraparams)  
-10. [ItemDisplayRuleSet](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects#itemdisplayruleset)  
+- [Contents](#contents)
+- [Tokens](#tokens)
+- [UnlockableDef](#unlockabledef)
+- [SurvivorDef](#survivordef)
+- [SkinDef](#skindef)
+- [SkillDef](#skilldef)
+- [SkillFamily](#skillfamily)
+- [EntityStateConfiguration](#entitystateconfiguration)
+- [NetworkSoundEventDef](#networksoundeventdef)
+- [BuffDef](#buffdef)
+- [CharacterCameraParams](#charactercameraparams)
+- [ItemDisplayRuleSet](#itemdisplayruleset)  
 
 ## Tokens
 Tokens are string variables used within ScriptableObjects and other components throughout the game. They are usually used to easily translate the game to other languages, but it's good to use these to both avoid conflicts and have a centrilised location to change them. Tokens must be added to the game through `R2API's` `LanguageAPI`. An example can be seen within `ThunderHenry/Scripts/Tokens.cs`. The tokens must be manually entered into the string token variable, so keep that in mind if you make any changes to Tokens throughout development.
