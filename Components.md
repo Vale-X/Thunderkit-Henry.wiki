@@ -12,27 +12,27 @@ A list of components used within ThunderHenry with a short description of each.
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody`
 | Component                   | Description                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Character Body              | The core of a BodyPrefab, this is where you define the character's stats and other variables.                   |
-| Character Motor             | Used to control motion of the Body, you can set your character's Mass and Air Control here.                     |
-| Character Direction         | While CharacterMotor is for positions, `CharacterDirection` is used for rotation and turn speed.#               |
-| Kinematic Character Motor   | Provides more in-depth physics and motion.                                                                      |
-| Character Network Transform | Provides information on player's transform to the network, for positioning in multiplayer.                      |
-| Camera Target Params        | For holding info on how the Camera should behave through a CharacterCameraParams.                               |
-| Model Locator               | Provides an easy way to get the mdlHenry and ModelBase GameObject through code.                                 |
-| Input Bank Test             | Handles input from the player, like keybinds. Also holds information like aiming.                               |
-| Health Component            | Handles damage, healing and other health related effects.                                                       |
-| Team Component              | Set the 'Team' of a player, for handling AI interactions and friendly fire.                                     |
-| Equipment Slot              | Holds the Equipment the player picks up, and handles equipment related code.                                    |
-| Interaction Driver          | Handles player Interaction input with items and interactibles (like portals, newt altars, etc).                 |
-| Interactor                  | Handles radius and interaction targeting. Also calls the interaction with the target itself.                    |
-| Set State On Hurt           | Handles character states when receiving damage (freeze, stun, etc).                                             |
-| Character Death Behaviour   | Controls what happens on Death. DeathState should be used to enable Ragdoll.                                    |
-| Network State Machine       | Handles State Machines on the character in relation to the network.                                             |
-| Sfx Locator                 | Holds sound strings for death, landing, etc.                                                                    |
-| Skill Locator               | Contains all of the GenericSkill Families for primary, secondary, etc. Also location for Passive skill setting. |
-| Entity State Machine        | Each named EntityStateMachine acts as a 'holder' for EntityStates (Skills).                                     |
-| Generic Skill               | Skill Family container for use with Skill States. Displays in lobby loadout selection.                          |
-| HenryController             | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
+| **Character Body**             | The core of a BodyPrefab, this is where you define the character's stats and other variables.                   |
+| **Character Motor**           | Used to control motion of the Body, you can set your character's Mass and Air Control here.                     |
+| **Character Direction**        | While CharacterMotor is for positions, `CharacterDirection` is used for rotation and turn speed.                |
+| **Kinematic Character Motor**   | Provides more in-depth physics and motion.                                                                      |
+| **Character Network Transform** | Provides information on player's transform to the network, for positioning in multiplayer.                      |
+| **Camera Target Params**        | For holding info on how the Camera should behave through a `CharacterCameraParams`.                             |
+| **Model Locator**               | Provides an easy way to get the `mdlHenry` and `ModelBase` GameObject through code.                             |
+| **Input Bank Test**            | Handles input from the player, like keybinds. Also holds information like aiming.                               |
+| **Health Component**            | Handles damage, healing and other health related effects.                                                       |
+| **Team Component**             | Set the 'Team' of a player, for handling AI interactions and friendly fire.                                     |
+| **Equipment Slot**             | Holds the Equipment the player picks up, and handles equipment related code.                                    |
+| **Interaction Driver**         | Handles player Interaction input with items and interactibles (like portals, newt altars, etc).                 |
+| **Interactor**               | Handles radius and interaction targeting. Also calls the interaction with the target itself.                    |
+| **Set State On Hurt**          | Handles character states when receiving damage (freeze, stun, etc).                                             |
+| **Character Death Behaviour**  | Controls what happens on Death. `DeathState` should be used to enable Ragdoll.                                  |
+| **Network State Machine**      | Handles State Machines on the character in relation to the network.                                             |
+| **Sfx Locator**                 | Holds sound strings for death, landing, etc.                                                                    |
+| **Skill Locator**               | Contains all of the `GenericSkill` Families for primary, secondary, etc. Also location for Passive skill setting.|
+| **Entity State Machine**       | Each named `EntityStateMachine acts` as a 'holder' for `EntityStates` (Skills).                                 |
+| **Generic Skill**              | Skill Family container for use with Skill States. Displays in lobby loadout selection.                          |
+| **HenryController**             | A custom component (HenryController.cs in Scripts/Components) for handling extra visuals.                       |
 
 ### Body mdl Components
 **ThunderHenry Example:** `ThunderHenry/HenryAssets/ThunderHenryBody > mdlHenry`
