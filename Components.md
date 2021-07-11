@@ -98,7 +98,7 @@ A list of Components useful for Projectiles.
 | **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
 
 ### Misc Components
-Components that are useful for Projectiles, but can be used elsewhere aswell.
+Components that are useful for Projectiles, but do not fit into other categories or can be used elsewhere.
 
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
@@ -108,8 +108,9 @@ Components that are useful for Projectiles, but can be used elsewhere aswell.
 | **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
 | **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
+| **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
 | **Deployable** | Makes the projectile a 'Deployable', meaning there's a limited number of instances allowed at once. There are a limited number of Deployable type slots (`DeployableSlots`), each with a different maximum value. `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. |
-| **Projectile Deploy To Owner** | Adds the `Deployable` to the owner's `DeployableSlot`, if able. [List of maximum Deployables per slot here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). **Use R2API's `DeployableAPI` to add a custom Deployable slot.** |
+| **Projectile Deploy To Owner** | Adds the `Deployable` to the owner's `DeployableSlot`, if able. List of maximum Deployables per slot [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). ***Use R2API's `DeployableAPI` to add a custom Deployable slot.*** |
 
 
 # Ghost Components
