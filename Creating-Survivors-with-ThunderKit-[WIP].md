@@ -18,12 +18,12 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
-### Prefabs/Components
+### [Prefabs/Components](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components)
 `ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. See **[Body Components for a descriptive list](https://github.com/Vale-X/Thunderkit-Henry/wiki/Components)** of what each component within ThunderHenryBody does. Other prefabs, such as for projectiles, visual effects, and others, also need to be given the correct components in order to function.
 
 **Important Note: While working with RoR2 Components, you may see much more variables within than expected. Most of these are private variables that are set by the component itself, and do not need to be set within Unity.**
 
-### Scriptable Objects
+### [Scriptable Objects](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects)
 Along with full prefabs, a feature that was not available previously is the use of `ScriptableObjects`. These are creatable assets that contain code and variables. `ScriptableObjects`  (Such as SkillDefs) were previously created within c# code, but through the use of Thunderkit, you can instead create them directly within Unity. An example of this would be `ThunderHenryDef` within `ThunderHenry/Definitions'; simply including this within the `SerializableContentPack` will add the survivor to the lobby survivor menu.
 
 The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's **[Scriptable Objects and Definitions here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Scriptable-Objects)**.
