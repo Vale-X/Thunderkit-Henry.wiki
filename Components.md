@@ -25,7 +25,7 @@ Many components have variables called `UnityEvent`, which were difficult to work
 | **Start Event** | `UnityEvent` activates on Start. |
 | **On Enable Event** | `UnityEvent` activates when component's GameObject is enabled. |
 | **On Disable Event** | `UnityEvent` activates when component's GameObject is disabled. |
-| **Projectile Impact Event Caller** | Activates upon GameObject's `OnProjectileImpact` is called.|
+| **Projectile Impact Event Caller** | Activates when GameObject's `OnProjectileImpact` is called.|
 | **Bool Event Splitter** | Method should be called manually by another `UnityEvent`, requiring a bool input. Activates `UnityEvent` `True` or `False` depending on bool.|
 | **Event On Body Deaths** | `UnityEvent` activates whenever a character dies. |
 | **On Player Enter Event** | `UnityEvent` activates when player enters a collider with `trigger` set to true.|
