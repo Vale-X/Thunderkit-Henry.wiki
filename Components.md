@@ -97,6 +97,7 @@ A list of Components useful for Projectiles.
 | **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
 | **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
 | **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
+| **Rigidbody** | Required to enable projectile movement. |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
 | **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with Projectiles. Fuse automatically starts on creation. |
