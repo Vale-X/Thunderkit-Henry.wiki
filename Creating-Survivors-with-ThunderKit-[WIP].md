@@ -1,7 +1,7 @@
 # Introduction
 **This tutorial expects you to have read [ThunderKit: First Steps](https://github.com/risk-of-thunder/R2Wiki/wiki/Thunderkit:-First-Steps) and [Creating Mods with Thunderkit](https://github.com/risk-of-thunder/R2Wiki/wiki/Creating-Mods-with-Thunderkit). It also expects have a basic understanding of Unity related concepts, such as Components and Prefabs. Previous experience in Risk of Rain 2 Modding is advised (I recommend that you check out the [original HenryTutorial](https://github.com/ArcPh1r3/HenryTutorial)) as well.**
 
-This is a guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. To get started, please download the **[ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry)** by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
+This is a rough guide for the creation of Survivors within Risk of Rain 2, using ThunderKit and the ThunderHenry project. It also helps introduce the ThunderKit workflow - as there are a lot of changes in how you create compared to creating mods without ThunderKit. To get started, please download the **[ThunderHenry project](https://github.com/Vale-X/Thunderkit-Henry)** by clicking the green `Code` button and selecting `Download Zip`. Extract the folder within the downloaded Zip file to an appropriate location, and open the `ThunderKitHenry` folder within as a Unity Project.
 
 The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages installed, along with some additional tools and packages added to make development a bit easier. This includes:
 
@@ -14,7 +14,7 @@ The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages insta
 The main bulk of the content is within the `Survivors` folder. Inside is `ThunderHenry` folder which contains the ThunderHenry survivor assembly definition and related content. If you duplicate this folder, the newly created folder's content will reference the previous folder. Please keep this in mind, and perhaps use two seperate instances of the ThunderHenry project - one for reference, and one for your custom survivor development.
 
 # ThunderKit Workflow
-Creation of survivors differ massively between the original Henry and ThunderKit Henry creation. This is due to the fact that you have access to all of the components and scripts that are within Risk of Rain 2; because of this, you can create an entire survivor without using an existing one as a base (which is what original Henry does). 
+Creation of survivors differ massively between the original Henry and ThunderKit Henry creation. This is due to the fact that you have access to all of the components and scripts that are within Risk of Rain 2. You can create an entire survivor without using an existing one as a base (which is what original Henry does), which means you must match the game's requirements for a survivor in order for things to function correctly. 
 
 [IMAGE HERE]
 
@@ -46,3 +46,34 @@ Much like Body Prefabs, the components usually added or set up through code with
 **[[Entity State Configuration|Scriptable-Objects#entitystateconfiguration]]**  
 
 There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies` (See **[[Scriptable Objects List | Scriptable-Objects]]** for an explanation on these `ScriptableObjects`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
+
+## Layers/Tags
+
+Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. Underneat is a list of Layers and Tags and their description.
+
+[IMAGE HERE]
+
+| Tag            | Description |   | Layer                            | Description |
+|----------------|-------------|---|----------------------------------|-------------|
+| Untagged       |             |   | 0: Default                       |             |
+| Respawn        |             |   | 1: TransparentFX                 |             |
+| Finish         |             |   | 2: IgnoreRaycast                 |             |
+| EditorOnly     |             |   | 4: Water                         |             |
+| MainCamera     |             |   | 5: UI                            |             |
+| Player         |             |   | 8: FakeActor                     |             |
+| GameController |             |   | 9: NoCollision                   |             |
+| Colored        |             |   | 10: Pickups                      |             |
+| BulletCollide  |             |   | 11: World                        |             |
+| InitialBurst   |             |   | 12: EntityPrecise                |             |
+| Chest          |             |   | 13: Debris                       |             |
+| CamAttachPoint |             |   | 14: Projectile                   |             |
+|                |             |   | 15: CollideWithCharacterHullOnly |             |
+|                |             |   | 16: ManualRender                 |             |
+|                |             |   | 17: Ragdoll                      |             |
+|                |             |   | 18: NoDraw                       |             |
+|                |             |   | 19: PrefabBrush                  |             |
+|                |             |   | 20: PostProcess                  |             |
+|                |             |   | 21: UI, WorldSpace               |             |
+|                |             |   | 22: PlayerBody                   |             |
+|                |             |   | 23: EnemyBody                    |             |
+|                |             |   | 24: TriggerZone                  |             |
