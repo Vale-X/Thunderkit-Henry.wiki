@@ -47,8 +47,9 @@ Much like Body Prefabs, the components usually added or set up through code with
 
 There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies` (See **[[Scriptable Objects List | Scriptable-Objects]]** for an explanation on these `ScriptableObjects`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
 
-## Layers/Tags
-**[[Tags and Layers|Miscellaneous#tags-and-layers]]**
+## Tags and Layers
+**[[Tags|Miscellaneous#tags]]**
+**[[Layers|Miscellaneous#layers]]**
 
 Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. See **[[Tags and Layers|Miscellaneous#tags-and-layers]]** for information on each type.
 
