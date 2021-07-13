@@ -101,8 +101,10 @@ A list of Components useful for Projectiles.
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
+| **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with Projectiles. Fuse automatically starts on creation. |
 | **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
 | **Projectile Deploy To Owner** | Adds the `Deployable` component of a Projectile to the owner's `DeployableSlot`, if able.  |
+| **Projectile Mage Firewall Controller** | Requires a prefab with a `ProjectileMageFirewallWalkerController` compponent. |
 | **Projectile Mage Firewall Walker Controller** | Creates projectile prefabs at a set rate along a line. |
 | **Projectile Grapple Controller** | Grapples the creator to the projectile, allowing swinging. (Loader grapple swing) |
 
@@ -124,6 +126,7 @@ A list of Components useful for Projectiles.
 | **Projectile Damage**               | Required if you're dealing damage of some sort - this is where you set the DamageType.     |
 | **Projectile Single Target Impact** | A simple impact component that damages the first target hit.                               |
 | **Projectile Impact Explosion**     | The standard AoE damage component, damages all enemis in a radius on impact.               |
+| **Projectile Explosion** | Similar to Impact Explosion, but must be triggered manually (through the use of a UnityEvent, for example).|
 | **Projectile Damage Trail**         | Attaches a prefab with a `DamageTrail` component, and controls it.                         |
 | **Damage Trail**                    | Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`. |
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
