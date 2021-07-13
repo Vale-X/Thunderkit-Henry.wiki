@@ -52,28 +52,3 @@ There is a unique aspect to creating Skills using Thunderkit beyond the use of `
 Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. Underneat is a list of Layers and Tags and their description.
 
 [IMAGE HERE]
-
-| Tag            | Description |   | Layer                            | Description |
-|----------------|-------------|---|----------------------------------|-------------|
-| Untagged       |Test Test Test Test Test Test Test Test Test Test Test Test Test             |   | 0: Default                       | Test Test Test Test Test Test Test Test Test Test              |
-| Respawn        |             |   | 1: TransparentFX                 |             |
-| Finish         |             |   | 2: IgnoreRaycast                 |             |
-| EditorOnly     |             |   | 4: Water                         |             |
-| MainCamera     |             |   | 5: UI                            |             |
-| Player         |             |   | 8: FakeActor                     |             |
-| GameController |             |   | 9: NoCollision                   |             |
-| Colored        |             |   | 10: Pickups                      |             |
-| BulletCollide  |             |   | 11: World                        |             |
-| InitialBurst   |             |   | 12: EntityPrecise                |             |
-| Chest          |             |   | 13: Debris                       |             |
-| CamAttachPoint |             |   | 14: Projectile                   |             |
-|                |             |   | 15: CollideWith CharacterHullOnly |             |
-|                |             |   | 16: ManualRender                 |             |
-|                |             |   | 17: Ragdoll                      |             |
-|                |             |   | 18: NoDraw                       |             |
-|                |             |   | 19: PrefabBrush                  |             |
-|                |             |   | 20: PostProcess                  |             |
-|                |             |   | 21: UI, WorldSpace               |             |
-|                |             |   | 22: PlayerBody                   |             |
-|                |             |   | 23: EnemyBody                    |             |
-|                |             |   | 24: TriggerZone                  |             |
