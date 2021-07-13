@@ -184,7 +184,7 @@ Components that have a noticable visual/mechanic change in game, such as movemen
 | **Flicker Light** | Flickers a light based on a `sin` wave. |
 | **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
 
-## Gameplay Miscellaneous Components
+### Gameplay Miscellaneous Components
 Components that have direct gameplay effects.
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
