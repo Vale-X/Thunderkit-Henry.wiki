@@ -39,3 +39,10 @@ The various `ScriptableObjects` you have access to are in the `Assets/Create` me
 Much like Body Prefabs, the components usually added or set up through code within the original Henry must be directly added to the prefabs within Unity. The visuals for a projectile (the Ghost) are usually seperate from the main projectile prefab, due to the fact that said ghost may be swapped out within `SkinDefs`. Some Projectiles (such as the Beetle Queen's Acid attack) have the visual effects within the Projectile instead of the ProjectileGhost. 
 
 `ThunderHenry/HenryAssets/Prefabs/Projectiles` contains an example projectile, the `HenryBombProjectile`. It contains the components necessary for the bomb, but there are many different components you can add to a projectile. See the **[[Projectile Components List| Components#projectile-components]]** for available projectile related components and **[[Ghost Projectile Components | Components#ghost-components]]** for visual effect ghost related components.  
+
+## Skills/EntityStates
+**[[Skill Defs|Scriptable-Objects#SkillDef]]**  
+**[[Skill Family|Scriptable-Objects#SkillFamily]]**  
+**[[Entity State Configuration|Scriptable-Objects#entitystateconfiguration]]**  
+
+There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies` (See **[[Scriptable Objects List | Scriptable-Objects]]** for an explanation on these `ScriptableObjects`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
