@@ -98,27 +98,29 @@ A list of Components useful for Projectiles.
 | **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
 | **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
 | **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
-| **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
 | **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
 | **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with Projectiles. Fuse automatically starts on creation. |
 | **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
+| **Projectile Fire Children** | Fires X child projectiles over Y duration. |
 | **Projectile Deploy To Owner** | Adds the `Deployable` component of a Projectile to the owner's `DeployableSlot`, if able.  |
-| **Projectile Mage Firewall Controller** | Requires a prefab with a `ProjectileMageFirewallWalkerController` compponent. |
+| **Projectile Mage Firewall Controller** | Requires a prefab with a `ProjectileMageFirewallWalkerController` compponent. Source of the `FireWall`. |
 | **Projectile Mage Firewall Walker Controller** | Creates projectile prefabs at a set rate along a line. |
 | **Projectile Grapple Controller** | Grapples the creator to the projectile, allowing swinging. (Loader grapple swing) |
 
+
 ***Required for a Projectile to function.**
 
-### Target Components
+### Movement and Target Components
 | Component                                | Description                                                                                           |
 |------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
+| **Boomerang Projectile** | Gives the Projectile a boomerang type return - example is `Sawmerang`. |
+| **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
 | **Projectile Target Component**          | Required by other Target related Components.                                                          |
 | **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
 | **Projectile Sphere Target Finder** | The same as `ProjectileDirecitonalTargetFinder`, but using a Sphere instead of a Cone. |
-| **Projectile Steer Towards Target**      | Turns the projectile towards a target, if any.                                                        |
-| **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
-| **** | |
+| **Projectile Steer Towards Target**      | Turns the projectile towards a target, if any. Requires a `ProjectileTargetComponent`. |
 
 ### Damage Components
 | Component                           | Description                                                                                |
@@ -132,9 +134,11 @@ A list of Components useful for Projectiles.
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
 | **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
+| **Projectile Intervale Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. |
 | **Projectile Funball Behaviour** | An AoE attack after a 'fuse' timer. Used within the Spite artifact. |
 | **Radial Force** | Pulls characters inside and applies damage based on the force. |
 | **Hook Projectile Impact** | Similar to `ProjectileSingleTargetImpact`, but pulls enemies hit by it towards the projectile's owner. |
+| **Projectile Parent Tether** | Example: `Stone Titan` boss's laser attack. Creates an effect using a prefab (prefab must have a `ChildLocator` and `LaserEnd` transform inside the locator. Periodically fires bullet attacks wherever it hits. |
 
 
 
@@ -160,6 +164,7 @@ Components that can be used in multiple locations and don't fit in with a set ca
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
+| **Buff Ward** | Creates an area that applies a `BuffDef` to any `CharacterBody` inside that matches the `TeamFilter`. |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
 | **Velocity Random On Start** | Selects a random velocity within a range and cone upon start. |
 | **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
@@ -174,3 +179,4 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Disable Collisions Between Colliders** | Disables collision between two groups of colliders on Start. |
 | **Team Filter** | Holder for a TeamIndex, can be used to filter out bodies of a certain type. |
 | **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
+| **Generic Display Name Provider** | Container for a display name token variable. |
