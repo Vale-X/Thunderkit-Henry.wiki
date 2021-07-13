@@ -1,6 +1,6 @@
 Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit has access to. Includes Tables that describe or notes variables that are not self-explanatory. Please keep in mind that a lot of these `ScriptableObjects` have to be added to the `SerializableContentPack` of your mod in order to work correctly, but some Definitions (`UnlockableDefs` and `EntityStateTypes`) are added automatically through code within ThunderHenry.
 
-`Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity.`
+`Note: The information below also applies to non-thunderkit mod development, but the ScriptableObjects referenced here must instead be created and stored within code instead of within Unity (if not using ThunderKit).`
 
 ## Contents
 - [SurvivorDef](#survivordef)
