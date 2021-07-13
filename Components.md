@@ -163,13 +163,8 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 # Miscellaneous Components
 Components that can be used in multiple locations and don't fit in with a set category..
 
-| Component                           | Description                                                                                |
-|-------------------------------------|--------------------------------------------------------------------------------------------|
-| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
-
-
 ### Visible Miscellaneous Components
-Components that have a noticable visual/mechanic change in game, such as movement or appearance.
+Components that have a noticable visual/mechanical focus, such as movement or appearance.
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
@@ -183,6 +178,7 @@ Components that have a noticable visual/mechanic change in game, such as movemen
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
 | **Flicker Light** | Flickers a light based on a `sin` wave. |
 | **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
+| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
 
 ### Gameplay Miscellaneous Components
 Components that have direct gameplay effects.
