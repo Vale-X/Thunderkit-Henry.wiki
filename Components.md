@@ -178,6 +178,7 @@ Components that have a noticable visual/mechanical focus, such as movement or ap
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
 | **Flicker Light** | Flickers a light based on a `sin` wave. |
 | **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
+| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Used to make GameObjects feel more floaty. |
 | **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
 
 ### Gameplay Miscellaneous Components
@@ -192,4 +193,3 @@ Components that have direct gameplay effects.
 | **Team Filter** | Holder for a TeamIndex, can be used to filter out bodies of a certain type. |
 | **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
 | **Generic Display Name Provider** | Container for a display name token variable. |
-| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Used to make GameObjects feel more floaty. |
