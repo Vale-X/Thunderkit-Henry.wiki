@@ -185,3 +185,4 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
 | **Generic Display Name Provider** | Container for a display name token variable. |
 | **Flicker Light** | Flickers a light based on a `sin` wave. |
+| **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
