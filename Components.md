@@ -165,24 +165,35 @@ Components that can be used in multiple locations and don't fit in with a set ca
 
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
-| **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
+| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
+
+
+### Visible Miscellaneous Components
+Components that have a noticable visual/mechanic change in game, such as movement or appearance.
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
-| **Buff Ward** | Creates an area that applies a `BuffDef` to any `CharacterBody` inside that matches the `TeamFilter`. |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
 | **Velocity Random On Start** | Selects a random velocity within a range and cone upon start. |
 | **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
 | **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
 | **RotateObject** | Rotates GameObject at a set speed. |
 | **MaintainRotation** | Keeps the transform's rotation set to a specified angle. |
-| **QuaternionPID** | Rotation similar to a real life drone - good for floating projectiles or bodies. |
-| **VectorPID** | Motion (such as Torque or Force) similar to a Drone. |
 | **Interpolated Transform**          | 'Smooths out' movement for a projectile.                                                   |
 | **Interpolated Transform Updater**  | Second component for the `InterpolatedTransform` component.                                |
-| **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
-| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Use to make the projectile feel more floaty. |
+| **Flicker Light** | Flickers a light based on a `sin` wave. |
+| **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
+
+## Gameplay Miscellaneous Components
+Components that have direct gameplay effects.
+| Component                           | Description                                                                                |
+|-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
+| **Buff Ward** | Creates an area that applies a `BuffDef` to any `CharacterBody` inside that matches the `TeamFilter`. |
+| **QuaternionPID** | Rotation similar to a real life drone - good for floating projectiles or bodies. |
+| **VectorPID** | Motion (such as Torque or Force) similar to a Drone. |
 | **Disable Collisions Between Colliders** | Disables collision between two groups of colliders on Start. |
 | **Team Filter** | Holder for a TeamIndex, can be used to filter out bodies of a certain type. |
 | **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
 | **Generic Display Name Provider** | Container for a display name token variable. |
-| **Flicker Light** | Flickers a light based on a `sin` wave. |
-| **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
+| **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Used to make GameObjects feel more floaty. |
