@@ -93,20 +93,20 @@ A list of Components useful for Projectiles.
 ### General Components
 | Component                           | Description                                                                                   |
 |-------------------------------------|-----------------------------------------------------------------------------------------------|
-| **Projectile Controller***           | The main Projectile component, contains the Ghost used for projectile visuals.                |
+| **Projectile Controller***           | The main projectile component, contains the Ghost used for projectile visuals.                |
 | **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
 | **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
 | **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
 | **Rigidbody*** | Required to enable projectile movement. |
-| **Projectile Character Controller** | Requires a CharacterController, travels forward with terrain collision.                       |
-| **Projectile Stick On Impact**      | Attaches a projectile to whatever it hits. Has an Event upon sticking.                        |
-| **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with Projectiles. Fuse automatically starts on creation. |
-| **Projectile Fire Effects** | Preiodically spawns a visual effect within the offset. |
-| **Projectile Fire Children** | Fires X child projectiles over Y duration. |
+| **Projectile Character Controller** | Requires a `CharacterController`, travels forward with terrain collision.                       |
+| **Projectile Stick On Impact**      | Attaches projectile to whatever it hits. Triggers a `UnityEvent` upon sticking.                        |
+| **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with projectiles. Fuse automatically starts on projectile creation. |
+| **Projectile Fire Effects** | Preiodically spawns a visual effect within an offset. |
+| **Projectile Fire Children** | Fires `X` child projectiles over `Y` duration. |
 | **Projectile Deploy To Owner** | Adds the `Deployable` component of a Projectile to the owner's `DeployableSlot`, if able.  |
-| **Projectile Mage Firewall Controller** | Requires a prefab with a `ProjectileMageFirewallWalkerController` compponent. Source of the `FireWall`. |
+| **Projectile Mage Firewall Controller** | Requires a prefab with a `ProjectileMageFirewallWalkerController` component. Source of the `FireWall`. |
 | **Projectile Mage Firewall Walker Controller** | Creates projectile prefabs at a set rate along a line. |
-| **Projectile Grapple Controller** | Grapples the creator to the projectile, allowing swinging. (Loader grapple swing) |
+| **Projectile Grapple Controller** | Grapples the creator to the projectile, allowing swinging. Example: Loader's `Grapple Fist`. |
 
 
 ***Required for a Projectile to function.**
@@ -115,7 +115,7 @@ A list of Components useful for Projectiles.
 | Component                                | Description                                                                                           |
 |------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
-| **Boomerang Projectile** | Gives the Projectile a boomerang type return - example is `Sawmerang`. |
+| **Boomerang Projectile** | Gives the Projectile a boomerang type return. Example: `Sawmerang` equipment projectile. |
 | **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
 | **Projectile Target Component**          | Required by other Target related Components.                                                          |
 | **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
@@ -133,7 +133,7 @@ A list of Components useful for Projectiles.
 | **Damage Trail**                    | Applies damage within a radius over time - used by prefabs within `ProjectileDamageTrail`. |
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
-| **Projectile Overlap Attack** | Damages upon impact, but can affect multiple targets. Does not destroy on impact. |
+| **Projectile Overlap Attack** | Damages targets that enter the `HitBoxGroup`. Does not destroy on impact. |
 | **Projectile Intervale Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. |
 | **Projectile Funball Behaviour** | An AoE attack after a 'fuse' timer. Used within the Spite artifact. |
 | **Radial Force** | Pulls characters inside and applies damage based on the force. |
