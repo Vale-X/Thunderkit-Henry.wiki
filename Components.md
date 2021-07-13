@@ -8,7 +8,7 @@
     + [Movement and Target Components](#movement-and-target-components)
     + [Damage Components](#damage-components)
 - [Ghost Components](#ghost-components)
-- [Miscellaneous Components](#miscellaneous-components
+- [Miscellaneous Components](#miscellaneous-components)
 
 # Unity Events
 Many components have variables called `UnityEvents`, which were difficult to work with before ThunderKit. `UnityEvents` are effectively custom commands that are triggered upon the activation of said UnityEvent. These commands can range from the activation of a GameObject, to the calling of a method within another component and more. They are extremely versatile, and should be kept in mind when working with things like Projectiles. 
