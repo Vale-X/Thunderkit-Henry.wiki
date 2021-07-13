@@ -1,4 +1,4 @@
-# Tags/Layers
+# Tags and Layers
 
 ### Tags
 
