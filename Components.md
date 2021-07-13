@@ -163,8 +163,8 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 # Miscellaneous Components
 Components that can be used in multiple locations and don't fit in with a set category..
 
-### Visible Miscellaneous Components
-Components that have a noticable visual/mechanical focus, such as movement or appearance.
+### Visual Miscellaneous Components
+Components that have a noticable visual focus, such as movement or appearance.
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
@@ -182,7 +182,7 @@ Components that have a noticable visual/mechanical focus, such as movement or ap
 | **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
 
 ### Gameplay Miscellaneous Components
-Components that have direct gameplay effects.
+Components that have mechanical/background effect.
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Deployable** | Makes the GameObject a 'Deployable', meaning there's a limited number of instances allowed at once per character. List of maximum DeployablesSlot values [here](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#deployables). `On Undeploy()` `UnityEvent` must kill/destroy the GameObject. ***Use R2API's `DeployableAPI` to add a custom Deployable slot.***|
