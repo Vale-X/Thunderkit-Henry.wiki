@@ -67,7 +67,7 @@ Layers and Tags must also be kept in mind when creating ThunderKit survivors, as
 | InitialBurst   |             |   | 12: EntityPrecise                |             |
 | Chest          |             |   | 13: Debris                       |             |
 | CamAttachPoint |             |   | 14: Projectile                   |             |
-|                |             |   | 15: CollideWithCharacterHullOnly |             |
+|                |             |   | 15: CollideWith CharacterHullOnly |             |
 |                |             |   | 16: ManualRender                 |             |
 |                |             |   | 17: Ragdoll                      |             |
 |                |             |   | 18: NoDraw                       |             |
