@@ -115,7 +115,7 @@ A list of Components useful for Projectiles.
 | Component                                | Description                                                                                           |
 |------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Projectile Simple**               | A simple movement component, travels forwards in a fixed direction.                           |
-| **Boomerang Projectile** | Gives the Projectile a boomerang type return. Example: `Sawmerang` equipment projectile. |
+| **Boomerang Projectile** | Gives the Projectile a boomerang type return after a duration or upon projectile impact, whatever occurs first. Example: `Sawmerang` equipment projectile. |
 | **Missile Controller**                   | Requires a `QuaternionPID` component. Controls movement of the projectile to match that of a Missile. |
 | **Projectile Target Component**          | Required by other Target related Components.                                                          |
 | **Projectile Directional Target Finder** | Searches and obtains a target within a cone. Has `UnityEvents` upon target acquisition or loss.       |
@@ -134,7 +134,7 @@ A list of Components useful for Projectiles.
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
 | **Projectile Overlap Attack** | Damages targets that enter the `HitBoxGroup`. Does not destroy on impact. |
-| **Projectile Intervale Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. |
+| **Projectile Interval Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. |
 | **Projectile Funball Behaviour** | An AoE attack after a 'fuse' timer. Used within the Spite artifact. |
 | **Radial Force** | Pulls characters inside and applies damage based on the force. |
 | **Hook Projectile Impact** | Similar to `ProjectileSingleTargetImpact`, but pulls enemies hit by it towards the projectile's owner. |
@@ -151,9 +151,12 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Projectile Ghost Controller*** | All Prefabs that will be used as Projectile Ghosts must have a `ProjectileGhostController`. |
 | **VFX Attributes**               | All GameObjects with visual effects (Particles) must have a `VFXAttributes` component.     |
+| **Effect Component** | Used for positioning and matching the ghost to the parent projectile. |
 | **Detach Particle On Destroy and End Emission** | Disconnects the particle and ends emmission, allowing a particle effect to finish more 'naturally' instead of suddenly disappearing. |
+| **Detach Trail On Destroy** | Detaches any `TrailRenderers` listed when Destroyed.
 | **Tether VfX** | Makes the prefab a Tether. Requres an `AnimateShaderAlpha`. |
 | **Tether Vfx Origin** | Creates the specified Tether prefab with a `TetherVfx` and handles it's transform. |
+| **Winch Control** | Attaches a Transform within the GameObject to ghost parent's `AttachmentString` transform. Ghost parent projectile must have `ModelLocator` and `ChildLocator`, latter of which must have an entry that matches `AttachementString` |
 
 ***Required for a ProjectileGhost to function.**
 
@@ -169,6 +172,7 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Velocity Random On Start** | Selects a random velocity within a range and cone upon start. |
 | **Align To Normal** | Aligns the GameObject the angle of the ground below the projectile. |
 | **Rotate Around Axis** | Rotates the GameObject around a specified axis. |
+| **RotateObject** | Rotates GameObject at a set speed. |
 | **MaintainRotation** | Keeps the transform's rotation set to a specified angle. |
 | **QuaternionPID** | Rotation similar to a real life drone - good for floating projectiles or bodies. |
 | **VectorPID** | Motion (such as Torque or Force) similar to a Drone. |
@@ -180,3 +184,4 @@ Components that can be used in multiple locations and don't fit in with a set ca
 | **Team Filter** | Holder for a TeamIndex, can be used to filter out bodies of a certain type. |
 | **Assign Team Filter To Team Component** | Does what it says in the name, on Start.|
 | **Generic Display Name Provider** | Container for a display name token variable. |
+| **Flicker Light** | Flickers a light based on a `sin` wave. |
