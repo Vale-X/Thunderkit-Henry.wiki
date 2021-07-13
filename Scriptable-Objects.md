@@ -74,7 +74,7 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 ## EntityStateConfiguration
 **ThunderHenry example:** `ThunderHenry/Definitions/Skills/StateConfigs/ThunderHenry.SkillStates.SlashCombo`
 
-`EntityStateConfigurations` are how you set variables for Assets within `EntityStates`. Within the original HenryTutorial, you would set the assets by getting a reference to them within `Assets.cs`. `EntityStateConfigurations` are an alternative method that's used by Hopoo and vanilla Risk of Rain 2, but require a specific setup considering we are making a mod - because of that, there's some additional explanation needed.
+`EntityStateConfigurations` are how you set external variables within `EntityStates`. Within the original HenryTutorial, you would set the assets by getting a reference to them within `Assets.cs`. `EntityStateConfigurations` are an alternative method that's used by Hopoo and vanilla Risk of Rain 2, but require a specific setup considering we are making a mod - because of that, there's some additional explanation needed.
 
 In order to set up and use an `EntityStateConfiguration`, two things are required. The AssemblyQualifiedName (explained in the table below), and the variables within the `EntityState` you are creating a configuration for. The variables you set with `EntityStateConfigurations` must specifically be `public` and have `[SerializeField]` attached to them - without this, there are likely to be issues with the config.
 
