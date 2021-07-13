@@ -18,17 +18,24 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
-### Body Prefabs/Components
+## Body Prefabs/Components
+**[[Player Body Components List| Components#player-body-components]]**  
+
 `ThunderHenryBody` within `HenryAssets` is an entire Survivor Body prefab, created from scratch. Within is all of the components and assets that make a BodyPrefab work as a survivor, so deleting necessary ones will likely cause bugs and issues. See **[[Body Components for a descriptive list | Components#player-body-components]]** of what each component within ThunderHenryBody does. Other prefabs, such as for projectiles, visual effects, and others, also need to be given the correct components in order to function.
 
 **Important Note: While working with RoR2 Components, you may see much more variables within than expected. Most of these are private variables that are set by the component itself, and do not need to be set within Unity.**
 
-### Scriptable Objects
+## Scriptable Objects
+**[[Scriptable Objects List | Scriptable-Objects]]**  
+
 Along with full prefabs, a feature that was not available previously is the use of `ScriptableObjects`. These are creatable assets that contain code and variables. `ScriptableObjects`  (Such as SkillDefs) were previously created within c# code, but through the use of Thunderkit, you can instead create them directly within Unity. An example of this would be `ThunderHenryDef` within `ThunderHenry/Definitions'; simply including this within the `SerializableContentPack` will add the survivor to the lobby survivor menu.
 
 The various `ScriptableObjects` you have access to are in the `Assets/Create` menu, with most being in the `RoR2` category. You can find more information about RoR2's **[[Scriptable Objects and Definitions here | Scriptable-Objects]]**.
 
-### Projectiles/VFX
+## Projectiles/VFX
+**[[Projectile Components List| Components#projectile-components]]**  
+**[[Ghost Projectile Components List| Components#ghost-components]]**  
+
 Much like Body Prefabs, the components usually added or set up through code within the original Henry must be directly added to the prefabs within Unity. The visuals for a projectile (the Ghost) are usually seperate from the main projectile prefab, due to the fact that said ghost may be swapped out within `SkinDefs`. Some Projectiles (such as the Beetle Queen's Acid attack) have the visual effects within the Projectile instead of the ProjectileGhost. 
 
 `ThunderHenry/HenryAssets/Prefabs/Projectiles` contains an example projectile, the `HenryBombProjectile`. It contains the components necessary for the bomb, but there are many different components you can add to a projectile. See the **[[Projectile Components List| Components#projectile-components]]** for available projectile related components and **[[Ghost Projectile Components | Components#ghost-components]]** for visual effect ghost related components.  
