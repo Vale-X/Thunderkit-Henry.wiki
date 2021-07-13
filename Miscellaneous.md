@@ -1,3 +1,49 @@
+# Tags/Layers
+
+### Tags
+
+| Tag            | Description |
+|----------------|-------------|
+| Untagged       |             |
+| Respawn        |             |
+| Finish         |             |
+| EditorOnly     |             |
+| MainCamera     |             |
+| Player         |             |
+| GameController |             |
+| Colored        |             |
+| BulletCollide  |             |
+| InitialBurst   |             |
+| Chest          |             |
+| CamAttachPoint |             |
+
+### Layers
+
+| Layer                            | Description |
+|----------------------------------|-------------|
+| 0: Default                       |             |
+| 1: TransparentFX                 |             |
+| 2: IgnoreRaycast                 |             |
+| 4: Water                         |             |
+| 5: UI                            |             |
+| 8: FakeActor                     |             |
+| 9: NoCollision                   |             |
+| 10: Pickups                      |             |
+| 11: World                        |             |
+| 12: EntityPrecise                |             |
+| 13: Debris                       |             |
+| 14: Projectile                   |             |
+| 15: CollideWithCharacterHullOnly |             |
+| 16: ManualRender                 |             |
+| 17: Ragdoll                      |             |
+| 18: NoDraw                       |             |
+| 19: PrefabBrush                  |             |
+| 20: PostProcess                  |             |
+| 21: UI, WorldSpace               |             |
+| 22: PlayerBody                   |             |
+| 23: EnemyBody                    |             |
+| 24: TriggerZone                  |             |
+
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
 
