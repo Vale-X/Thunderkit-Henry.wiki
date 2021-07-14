@@ -45,7 +45,7 @@ Much like Body Prefabs, the components usually added or set up through code with
 **[[Skill Family|Scriptable-Objects#SkillFamily]]**  
 **[[Entity State Configuration|Scriptable-Objects#entitystateconfiguration]]**  
 
-There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies` (See **[[Scriptable Objects List | Scriptable-Objects]]** for an explanation on these `ScriptableObjects`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
+There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
 
 [IMAGE HERE - SKILL SCRIPTABLE SETUP (FAMILY / DEF / CONFIG)]
 
