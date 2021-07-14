@@ -65,4 +65,4 @@ Check the image below for a quick summary of skill setup in ThunderKit (Open ima
 
 Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. See **[[Tags and Layers|Miscellaneous#tags-and-layers]]** for information on each type.
 
-[IMAGE HERE - TAG AND LAYER LOCATION]
+![ThunderKit Layers and Tags](https://i.imgur.com/s6ZGOdL.png)
