@@ -55,7 +55,7 @@ In order to set up and use an `EntityStateConfiguration`, two things must be set
 
 Check the image below for a quick summary of skill setup in ThunderKit (Open image in new tab for bigger text).
 
-![ThunderHenry Risk of Rain 2 Tutorial Skills SkillStates SkillDef EntityStateConfiguration AssemblyQualifiedName](https://i.imgur.com/BMhEOxd.png)
+![ThunderHenry Risk of Rain 2 Tutorial Skills SkillStates SkillDef EntityStateConfiguration AssemblyQualifiedName](https://i.imgur.com/KwAKDFR.png)
 
 ## Tags and Layers
 **[[Tags|Miscellaneous#tags]]**  
