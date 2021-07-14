@@ -53,7 +53,7 @@ In order to set up and use an `EntityStateConfiguration`, two things must be set
 
 `AssemblyQualifiedName` must not only contain the EntityState with it's namespace, but also the Assembly (`.dll` file) that the EntityState resides in. You can get a print out of what this should be through ThunderHenry. Make sure `Debug` is enabled within `ThunderHenryPlugin`, then build and run the mod. Within the Debug Log, you will see a print out along the lines of `DEBUG: TypeName print:`. This is what you must have within AssemblyQualifiedName, replacing the `EntityState` listed at the beginning to the desired `EntityState` for each configuration.
 
-Check the image below for a quick summary of skill setup in ThunderKit
+Check the image below for a quick summary of skill setup in ThunderKit (Open image in new tab for bigger text).
 
 ![ThunderHenry Risk of Rain 2 Tutorial Skills SkillStates SkillDef EntityStateConfiguration AssemblyQualifiedName](https://i.imgur.com/BMhEOxd.png)
 
