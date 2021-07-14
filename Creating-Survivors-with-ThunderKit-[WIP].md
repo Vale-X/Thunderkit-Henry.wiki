@@ -47,6 +47,12 @@ Much like Body Prefabs, the components usually added or set up through code with
 
 There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
 
+Within the original HenryTutorial, you would set the assets by getting a reference to them within `Assets.cs`. `EntityStateConfigurations` are an alternative method that's used by Hopoo and vanilla Risk of Rain 2, but require a specific setup considering we are making a mod - because of that, there's some additional explanation needed.
+
+In order to set up and use an `EntityStateConfiguration`, two things must be set correctly. The `AssemblyQualifiedName` variable within the Configuration and the variables themselves within the `EntityState` script. The variables within a script that you set with `EntityStateConfigurations` must specifically be `public` and have `[SerializeField]` attached to them - without this, there are likely to be issues with the config.
+
+`AssemblyQualifiedName` must not only contain the EntityState with it's namespace, but also the Assembly (`.dll` file) that the EntityState resides in. You can get a print out of what this should be through ThunderHenry. Make sure `Debug` is enabled within `ThunderHenryPlugin`, then build and run the mod. Within the Debug Log, you will see a print out along the lines of `DEBUG: TypeName print:`. This is what you must have within AssemblyQualifiedName, replacing the `EntityState` listed at the beginning to the desired `EntityState` for each configuration.
+
 [IMAGE HERE - SKILL SCRIPTABLE SETUP (FAMILY / DEF / CONFIG)]
 
 ## Tags and Layers
