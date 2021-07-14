@@ -74,13 +74,13 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 ## EntityStateConfiguration
 **ThunderHenry example:** `ThunderHenry/Definitions/Skills/StateConfigs/ThunderHenry.SkillStates.SlashCombo`
 
-`EntityStateConfigurations` are how you set external variables within `EntityStates`. Within the original HenryTutorial, you would set the assets by getting a reference to them within `Assets.cs`. `EntityStateConfigurations` are an alternative method that's used by Hopoo and vanilla Risk of Rain 2, but require a specific setup considering we are making a mod - because of that, there's some additional explanation needed.
+`EntityStateConfigurations` are how you set external variables within `EntityStates`. They can be used to set any public variable with the `[SerializeField]` attribute attached - this guarantees that they work, as issues may potentially arise without these two settings. This can also be applied to variables that are inherited from a parent script within an `EntityState`, provided they are public and have [SerializeField] as well.
 
-In order to set up and use an `EntityStateConfiguration`, two things are required. The AssemblyQualifiedName (explained in the table below), and the variables themselves. The variables within a script that you set with `EntityStateConfigurations` must specifically be `public` and have `[SerializeField]` attached to them - without this, there are likely to be issues with the config.
+See ThunderHenry's tutorial [[Skills/EntityStates|Creating-Survivors-with-ThunderKit-[WIP]#skillsentitystates]] for a more in depth look at `EntityStateConfigurations`.
 
 | Variable                   | Description                                                                                                                                                                                                                                                                                                                                             |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TargetType                 | The `AssemblyQualifiedName` is different per dll mod. Make sure `Debug` is enabled within `ThunderHenryPlugin`, then build and run the mod. Within the Debug Log, you will see a print out along the lines of `DEBUG: TypeName print:`. This is what you must have within AssemblyQualifiedName, replacing the state to the desired EntityState for each configuration. |
+| TargetType                 | The `EntityState` with namespace, followed by the Assembly that contains said `EntityState`. |
 | SerialisedFieldsCollection | Each entry is for setting a singular variable: make sure the `FieldName` matches the name of the variable, and you put the appropriate type in either the `StringValue` or `ObjectValue`.                                                                                                                                                               |
 
 ## NetworkSoundEventDef
