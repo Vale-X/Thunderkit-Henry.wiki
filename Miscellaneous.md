@@ -4,7 +4,6 @@
 
 | Tag            | Description |
 |----------------|-------------|
-| Untagged       |             |
 | Respawn        |             |
 | Finish         |             |
 | EditorOnly     |             |
@@ -21,7 +20,6 @@
 
 | Layer                            | Description |
 |----------------------------------|-------------|
-| 0: Default                       |             |
 | 1: TransparentFX                 |             |
 | 2: IgnoreRaycast                 |             |
 | 4: Water                         |             |
