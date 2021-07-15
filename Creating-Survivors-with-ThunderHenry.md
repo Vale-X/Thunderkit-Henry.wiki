@@ -71,3 +71,6 @@ Check the image below for a quick summary of skill setup in ThunderKit (Open ima
 Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. See **[[Tags and Layers|Miscellaneous#tags-and-layers]]** for information on each type.
 
 ![ThunderKit Layers and Tags](https://i.imgur.com/YAY5g5Y.png)
+
+## Sounds
+The creation of Sounds requires a `WWise` Unity installation, which as of now has not been added to the ThunderHenry unity project. A future release will fully support custom sound creation along with a tutorial on how to do so.
