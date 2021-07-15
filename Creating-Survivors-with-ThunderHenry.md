@@ -73,4 +73,4 @@ Layers and Tags must also be kept in mind when creating ThunderKit survivors, as
 ![ThunderKit Layers and Tags](https://i.imgur.com/YAY5g5Y.png)
 
 ## Sounds
-The creation of Sounds requires a `WWise` Unity installation, which as of now has not been added to the ThunderHenry unity project. A future release will fully support custom sound creation along with a tutorial on how to do so.
+**The creation of Sounds requires a `WWise` Unity installation, which as of now has not been added to the ThunderHenry unity project. A future release will fully support custom sound creation along with a tutorial on how to do so. WWise must be installed on a fresh unity project in order to work correctly.**
