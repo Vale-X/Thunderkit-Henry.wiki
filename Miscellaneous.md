@@ -25,22 +25,22 @@
 | 4: Water                         |             |
 | 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
-| 9: NoCollision                   |             |
-| 10: Pickups                      |             |
-| 11: World                        |             |
-| 12: EntityPrecise                | Used by GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
+| 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
+| 10: Pickups                      | For dropped items in the game, before picking them up.            |
+| 11: World                        | For static world meshes within the environment.            |
+| 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
 | 13: Debris                       |             |
-| 14: Projectile                   | Used by Projectiles.            |
-| 15: CollideWithCharacterHullOnly |             |
+| 14: Projectile                   | Used by all Projectiles.            |
+| 15: CollideWithCharacterHullOnly | Collides with Characters and nothing else.            |
 | 16: ManualRender                 |             |
-| 17: Ragdoll                      | Used by GameObjects that are refernced in the `RagdollComponent` of a body.            |
+| 17: Ragdoll                      | GameObjects that are refernced in the `RagdollComponent` of a body.            |
 | 18: NoDraw                       |             |
 | 19: PrefabBrush                  |             |
-| 20: PostProcess                  |             |
+| 20: PostProcess                  | Primary Post-Process layer. All GameObjects with PostProcess effects must be on this layer.           |
 | 21: UI, WorldSpace               | Used by diegetic UI that have a physical place in the world instead of the screen.            |
-| 22: PlayerBody                   |             |
-| 23: EnemyBody                    |             |
-| 24: TriggerZone                  |             |
+| 22: PlayerBody                   | Assigned in-game.            |
+| 23: EnemyBody                    | Assigned in-game.            |
+| 24: TriggerZone                  | Colliders that have Trigger enabled.            |
 
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
