@@ -27,6 +27,8 @@ ThunderHenry comes with the default `Stage` pipeline from ThunderKit in the fold
 
 When building for a release, select the `Stage` pipline and within `Stage Asset Bundles`, select `Chunk Based Compression` within `Asset Bundle Build Options`. This takes longer to build, but results in a much smaller file! Otherwise, use `Uncompressed Asset Bundle` for faster build times.
 
+![ThunderKit Release Build Compression](https://i.imgur.com/GXgx7xi.png)
+
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
 
