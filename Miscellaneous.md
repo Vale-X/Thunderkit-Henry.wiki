@@ -9,7 +9,7 @@
 | Finish         |             |
 | EditorOnly     |             |
 | MainCamera     |             |
-| Player         |             |
+| Player         | Base GameObject of a player's Body Prefab must have this tag.            |
 | GameController |             |
 | Colored        |             |
 | BulletCollide  |             |
@@ -25,21 +25,21 @@
 | 1: TransparentFX                 |             |
 | 2: IgnoreRaycast                 |             |
 | 4: Water                         |             |
-| 5: UI                            |             |
+| 5: UI                            | Used by any non-world form of UI in the game.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   |             |
 | 10: Pickups                      |             |
 | 11: World                        |             |
-| 12: EntityPrecise                |             |
+| 12: EntityPrecise                | Used by GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
 | 13: Debris                       |             |
-| 14: Projectile                   |             |
+| 14: Projectile                   | Used by Projectiles.            |
 | 15: CollideWithCharacterHullOnly |             |
 | 16: ManualRender                 |             |
-| 17: Ragdoll                      |             |
+| 17: Ragdoll                      | Used by GameObjects that are refernced in the `RagdollComponent` of a body.            |
 | 18: NoDraw                       |             |
 | 19: PrefabBrush                  |             |
 | 20: PostProcess                  |             |
-| 21: UI, WorldSpace               |             |
+| 21: UI, WorldSpace               | Used by diegetic UI that have a physical place in the world instead of the screen.            |
 | 22: PlayerBody                   |             |
 | 23: EnemyBody                    |             |
 | 24: TriggerZone                  |             |
