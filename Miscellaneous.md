@@ -36,7 +36,7 @@
 | 17: Ragdoll                      | GameObjects that are refernced in the `RagdollComponent` of a body.            |
 | 18: NoDraw                       |             |
 | 19: PrefabBrush                  |             |
-| 20: PostProcess                  | Primary Post-Process layer. All GameObjects with PostProcess effects must be on this layer.           |
+| 20: PostProcess                  | Primary Post-Process layer. GameObjects with PostProcess effects must use this layer.           |
 | 21: UI, WorldSpace               | Used by diegetic UI that have a physical place in the world instead of the screen.            |
 | 22: PlayerBody                   | Assigned in-game.            |
 | 23: EnemyBody                    | Assigned in-game.            |
