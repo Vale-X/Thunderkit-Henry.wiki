@@ -30,11 +30,8 @@ Due to how Unity References work, it's not possible to simply copy the folder, a
 2. Contents within `Survivors/ThunderHenry/`. ContentPack, Manifest and contents, assembly definion and contents, and all variables inside said assets.
 3. `ThunderHenry` or `Henry` words within scripts. Reccomended to not use `Replace`, instead go through each script and `Right click > Rename` things seperately.
 4. `Survivors/ThunderHenry/Scripts/Assets.cs` - match name of assetBundleName to Manifest's new AssetBundleName and contentPackName to `ThunderHenryContentPack's` new name.
-3. `Survivors/ThunderHenry/HenryAssets` folder
-4. Tokens within `Survivors/ThunderHenry/Scripts/Tokens.cs`
-4. All Definitions within `Survivors/ThunderHenry/Definitions` and any Token contents
-5. `Survivors/ThunderHenry/ThunderHenryBody` and `ThunderHenryDisplay`.
-6. Tokens within `Survivors/ThunderHenry/HenryAssets/ThunderHenryBody`
+5. Tokens within `Survivors/ThunderHenry/Scripts/Tokens.cs`.
+
 
 
 ## Building ThunderHenry
@@ -71,6 +68,7 @@ Much like Body Prefabs, the components usually added or set up through code with
 **[[Skill Family|Scriptable-Objects#SkillFamily]]**  
 **[[Entity State Configuration|Scriptable-Objects#entitystateconfiguration]]**  
 
+### EntityStates
 There is a unique aspect to creating Skills using Thunderkit beyond the use of `SkillDefs` and `SkillFamilies`. This is due to the use of **[[EntityStateConfigurations| Scriptable-Objects#entitystateconfiguration]]** to set references within an EntityState.
 
 Within the original HenryTutorial, you would set the assets by getting a reference to them within `Assets.cs`. `EntityStateConfigurations` are an alternative method that's used by Hopoo and vanilla Risk of Rain 2, but require a specific setup considering we are making a mod - because of that, there's some additional explanation needed.
@@ -82,6 +80,9 @@ In order to set up and use an `EntityStateConfiguration`, two things must be set
 Check the image below for a quick summary of skill setup in ThunderKit (Open image in new tab for bigger text).
 
 ![ThunderHenry Risk of Rain 2 Tutorial Skills SkillStates SkillDef EntityStateConfiguration AssemblyQualifiedName](https://i.imgur.com/KwAKDFR.png)
+
+### Adding additional skill families
+Extra skill families are rather simple to add - you simply need to add a new `GenericSkill` component onto the Body Prefab, and add the `SkillFamily` to it. The name of the Skill Name determines the name that appears on the left within loadout selection. However, keep note this does not add extra skill slots or buttons - that requires more custom modding or the use of another mod in tandem.
 
 ## Tags and Layers
 **[[Tags|Miscellaneous#tags]]**  
