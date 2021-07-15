@@ -45,7 +45,7 @@
 Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
 **DO NOT EDIT LAYER SETTINGS.**
 
-![Risk of Rain 2 Layer Settings](https://i.imgur.com/f31NaWg.png)  
+![Risk of Rain 2 Layer Settings](https://i.imgur.com/XGxYQgZ.png)  
 *Screenshot has been edited for ease of reading.
 
 # Deployables
