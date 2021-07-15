@@ -10,11 +10,11 @@
 | MainCamera     | Unity Default. Used by primary Scene Camera.            |
 | Player         | Unity Default. Base GameObject of a player's Body Prefab must have this tag.            |
 | GameController | Unity Default. Unused by RoR2 (?).           |
-| Colored        |             |
-| BulletCollide  |             |
-| InitialBurst   |             |
-| Chest          |             |
-| CamAttachPoint |             |
+| Colored        | Unused by RoR2 (?).            |
+| BulletCollide  | Unused by RoR2 (?).            |
+| InitialBurst   | Unused by RoR2 (?).            |
+| Chest          | Unused by RoR2 (?).            |
+| CamAttachPoint | Unused by RoR2 (?).            |
 
 ### Layers
 
