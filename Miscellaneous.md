@@ -4,12 +4,12 @@
 
 | Tag            | Description |
 |----------------|-------------|
-| Respawn        | Unity Default.            |
-| Finish         | Unity Default.            |
+| Respawn        | Unity Default. Unused by RoR2 (?).           |
+| Finish         | Unity Default. Unused by RoR2 (?).           |
 | EditorOnly     | Unity Default. Does not appear in-game.            |
 | MainCamera     | Unity Default. Used by primary Scene Camera.            |
 | Player         | Unity Default. Base GameObject of a player's Body Prefab must have this tag.            |
-| GameController | Unity Default.            |
+| GameController | Unity Default. Unused by RoR2 (?).           |
 | Colored        |             |
 | BulletCollide  |             |
 | InitialBurst   |             |
@@ -20,10 +20,10 @@
 
 | Layer                            | Description |
 |----------------------------------|-------------|
-| 1: TransparentFX                 |             |
-| 2: IgnoreRaycast                 |             |
-| 4: Water                         |             |
-| 5: UI                            | Used by UI that is attached to the screen directly.            |
+| 1: TransparentFX                 | Unity Default.             |
+| 2: IgnoreRaycast                 | Unity Default. Ignores any `Raycasts`.           |
+| 4: Water                         | Unity Default. Used by Water effects.            |
+| 5: UI                            | Unity Default. Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
 | 10: Pickups                      | Used by pickup objects. Collides with World and Default (players).            |
