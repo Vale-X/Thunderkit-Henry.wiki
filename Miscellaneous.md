@@ -26,10 +26,10 @@
 | 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
-| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up. Also used with visuals relating to said pickup.            |
+| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up.            |
 | 11: World                        | For static world meshes within the environment.            |
 | 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
-| 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items.            |
+| 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items. Does not interact with players - for that, use `Pickups`.            |
 | 14: Projectile                   | Used by all Projectiles.            |
 | 15: CollideWith CharacterHullOnly | Collides with Characters and nothing else.            |
 | 16: ManualRender                 |             |
@@ -41,6 +41,11 @@
 | 22: PlayerBody                   | Assigned in-game.            |
 | 23: EnemyBody                    | Assigned in-game.            |
 | 24: TriggerZone                  | Colliders that have Trigger enabled.            |
+
+Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
+**DO NOT EDIT LAYER SETTINGS.**
+
+![Risk of Rain 2 Layer Settings](https://i.imgur.com/zq1Cjt0.png)
 
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
