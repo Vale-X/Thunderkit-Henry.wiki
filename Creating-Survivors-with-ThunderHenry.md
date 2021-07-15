@@ -25,6 +25,8 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 ## Building ThunderHenry
 ThunderHenry comes with the default `Stage` pipeline from ThunderKit in the folder (`Survivors/ThunderHenry/Stage.asset`). Hitting Execute will build the mod in the unity project foder: `ThunderkitHenry/ThunderKit/Staging/ThunderHenry/plugins/ThunderHenry`. The `AssetBundle` is built seperately from the mod, and must stay with the `.dll` file. These are the minimum required files for the mod to work correctly.
 
+When building for a release, select the `Stage` pipline and within `Stage Asset Bundles`, select `Chunk Based Compression` within `Asset Bundle Build Options`. This takes longer to build, but results in a much smaller file! Otherwise, use `Uncompressed Asset Bundle` for faster build times.
+
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
 
