@@ -23,7 +23,7 @@
 | 1: TransparentFX                 |             |
 | 2: IgnoreRaycast                 |             |
 | 4: Water                         |             |
-| 5: UI                            | Used by any non-world form of UI in the game.            |
+| 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   |             |
 | 10: Pickups                      |             |
