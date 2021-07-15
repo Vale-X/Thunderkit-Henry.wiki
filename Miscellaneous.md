@@ -17,6 +17,11 @@
 | CamAttachPoint | Unused by RoR2 (?).            |
 
 ### Layers
+Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
+**DO NOT EDIT LAYER SETTINGS.**
+
+![Risk of Rain 2 Layer Settings](https://i.imgur.com/XGxYQgZ.png)  
+*Screenshot has been edited for ease of reading.
 
 | Layer                            | Description |
 |----------------------------------|-------------|
@@ -41,12 +46,6 @@
 | 22: PlayerBody                   | Assigned automatically in-game.            |
 | 23: EnemyBody                    | Assigned automatically in-game.            |
 | 24: TriggerZone                  | Colliders that have Trigger enabled.            |
-
-Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
-**DO NOT EDIT LAYER SETTINGS.**
-
-![Risk of Rain 2 Layer Settings](https://i.imgur.com/XGxYQgZ.png)  
-*Screenshot has been edited for ease of reading.
 
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
