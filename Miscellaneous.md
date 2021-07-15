@@ -24,7 +24,7 @@
 | 2: IgnoreRaycast                 | Unity Default. `Raycasts` ignore GameObjects with this layer.           |
 | 4: Water                         | Unity Default. Used by Water effects.            |
 | 5: UI                            | Unity Default. Used by UI that is attached to the screen directly.            |
-| 8: FakeActor                     |             |
+| 8: FakeActor                     | (?)            |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
 | 10: Pickups                      | Used by pickup objects. Collides with World and Default (players).            |
 | 11: World                        | For static world meshes within the environment.            |
@@ -32,14 +32,14 @@
 | 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items. Does not interact with players - for that, use `Pickups`.            |
 | 14: Projectile                   | Used by all Projectiles.            |
 | 15: CollideWith CharacterHullOnly | Collides with Characters and nothing else.            |
-| 16: ManualRender                 |             |
+| 16: ManualRender                 | (?)            |
 | 17: Ragdoll                      | GameObjects that are refernced in the `RagdollComponent` of a body.            |
-| 18: NoDraw                       |             |
-| 19: PrefabBrush                  |             |
+| 18: NoDraw                       | (?)            |
+| 19: PrefabBrush                  | (?)            |
 | 20: PostProcess                  | Primary Post-Process layer. GameObjects with PostProcess effects must use this layer.           |
 | 21: UI, WorldSpace               | Used by diegetic UI that have a physical place in the world instead of the screen.            |
-| 22: PlayerBody                   | Assigned in-game.            |
-| 23: EnemyBody                    | Assigned in-game.            |
+| 22: PlayerBody                   | Assigned automatically in-game.            |
+| 23: EnemyBody                    | Assigned automatically in-game.            |
 | 24: TriggerZone                  | Colliders that have Trigger enabled.            |
 
 Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
