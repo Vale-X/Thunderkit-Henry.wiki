@@ -22,6 +22,20 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
+## Renaming the Survivor
+
+Due to how Unity References work, it's not possible to simply copy the folder, as such, the `Survivors/ThunderHenry` folder and contents within should be renamed for your own survivor. Below are the things that should be kept in mind when renaming the project to seperate it from ThunderHenry.
+
+1. `Survivors/ThunderHenry` folder
+2. Contents within `Survivors/ThunderHenry/`. ContentPack, Manifest and contents, assembly definion and contents, and all variables inside said assets.
+3. `ThunderHenry` or `Henry` words within scripts. Reccomended to not use `Replace`, instead go through each script and `Right click > Rename` things seperately.
+3. `Survivors/ThunderHenry/HenryAssets` folder
+4. Tokens within `Survivors/ThunderHenry/Scripts/Tokens.cs`
+4. All Definitions within `Survivors/ThunderHenry/Definitions` and any Token contents
+5. `Survivors/ThunderHenry/ThunderHenryBody` and `ThunderHenryDisplay`.
+6. Tokens within `Survivors/ThunderHenry/HenryAssets/ThunderHenryBody`
+
+
 ## Building ThunderHenry
 ThunderHenry comes with the default `Stage` pipeline from ThunderKit in the folder (`Survivors/ThunderHenry/Stage.asset`). Hitting Execute will build the mod in the unity project foder: `ThunderkitHenry/ThunderKit/Staging/ThunderHenry/plugins/ThunderHenry`. The `AssetBundle` is built seperately from the mod, and must stay with the `.dll` file. These are the minimum required files for the mod to work correctly.
 
