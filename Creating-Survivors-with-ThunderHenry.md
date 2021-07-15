@@ -22,9 +22,9 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
-## Renaming the Survivor
+## Renaming ThunderHenry
 
-Due to how Unity References work, it's not possible to simply copy the folder, as such, the `Survivors/ThunderHenry` folder and contents within should be renamed for your own survivor. Below are the things that should be kept in mind when renaming the project to seperate it from ThunderHenry.
+Due to how Unity References work, it's not possible to simply copy the folder, as such, the `Survivors/ThunderHenry` folder and contents within should be renamed for your own survivor (It is reccomended to have two copies of the ThunderHenry project, one for reference, and one for your survivor) Below are the things that should be kept in mind when renaming the project to seperate it from ThunderHenry.
 
 1. `Survivors/ThunderHenry` folder
 2. Contents within `Survivors/ThunderHenry/`. ContentPack, Manifest and contents, assembly definion and contents, and all variables inside said assets.
