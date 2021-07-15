@@ -1,1 +1,1 @@
-Welcome to the Thunderkit-Henry wiki!
+[[Main ThunderHenry tutorial is here|Creating-Survivors-With-ThunderHenry]]
