@@ -4,12 +4,12 @@
 
 | Tag            | Description |
 |----------------|-------------|
-| Respawn        |             |
-| Finish         |             |
-| EditorOnly     |             |
-| MainCamera     |             |
-| Player         | Base GameObject of a player's Body Prefab must have this tag.            |
-| GameController |             |
+| Respawn        | Unity Default.            |
+| Finish         | Unity Default.            |
+| EditorOnly     | Unity Default. Does not appear in-game.            |
+| MainCamera     | Unity Default. Used by primary Scene Camera.            |
+| Player         | Unity Default. Base GameObject of a player's Body Prefab must have this tag.            |
+| GameController | Unity Default.            |
 | Colored        |             |
 | BulletCollide  |             |
 | InitialBurst   |             |
@@ -26,10 +26,10 @@
 | 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
-| 10: Pickups                      | For dropped items in the game, before picking them up.            |
+| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up.            |
 | 11: World                        | For static world meshes within the environment.            |
 | 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
-| 13: Debris                       |             |
+| 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items.            |
 | 14: Projectile                   | Used by all Projectiles.            |
 | 15: CollideWith CharacterHullOnly | Collides with Characters and nothing else.            |
 | 16: ManualRender                 |             |
