@@ -26,7 +26,7 @@
 | 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
-| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up.            |
+| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up. Also used with visuals relating to said pickup.            |
 | 11: World                        | For static world meshes within the environment.            |
 | 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
 | 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items.            |
