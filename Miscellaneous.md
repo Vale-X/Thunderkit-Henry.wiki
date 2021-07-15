@@ -31,7 +31,7 @@
 | 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
 | 13: Debris                       |             |
 | 14: Projectile                   | Used by all Projectiles.            |
-| 15: CollideWithCharacterHullOnly | Collides with Characters and nothing else.            |
+| 15: CollideWith CharacterHullOnly | Collides with Characters and nothing else.            |
 | 16: ManualRender                 |             |
 | 17: Ragdoll                      | GameObjects that are refernced in the `RagdollComponent` of a body.            |
 | 18: NoDraw                       |             |
