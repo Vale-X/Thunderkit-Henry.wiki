@@ -68,8 +68,8 @@ Deployables are a type of GameObject that has the Deployable component attached,
 | **PowerWard*** | 1. Used by the `Mercurial Rachis` lunar item. |
 | **CrippleWard*** | 5. Used by the `Effigy Of Grief` lunar item.|
 | **DeathProjectile*** | 3. Used by the `Forgive Me Please` equipment. |
-| **RoboBallRedBuddy** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
-| **RoboBallRedBuddy** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
+| **RoboBallRedBuddy*** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
+| **RoboBallRedBuddy*** | 1. Doubled by Swarm Artifact. Used by the `Empathy Cores` item. |
 
 
 
