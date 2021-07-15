@@ -20,8 +20,8 @@
 
 | Layer                            | Description |
 |----------------------------------|-------------|
-| 1: TransparentFX                 | Unity Default.             |
-| 2: IgnoreRaycast                 | Unity Default. Ignores any `Raycasts`.           |
+| 1: TransparentFX                 | Unity Default. Visual effects like Lens Flares will appear through GameObjects on this layer.            |
+| 2: IgnoreRaycast                 | Unity Default. `Raycasts` ignore GameObjects with this layer.           |
 | 4: Water                         | Unity Default. Used by Water effects.            |
 | 5: UI                            | Unity Default. Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
