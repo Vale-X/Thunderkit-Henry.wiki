@@ -26,7 +26,7 @@
 | 5: UI                            | Used by UI that is attached to the screen directly.            |
 | 8: FakeActor                     |             |
 | 9: NoCollision                   | For non-static colliders that do not interact with World layer GameObjects.           |
-| 10: Pickups                      | Used by GameObjects that interact with the player and can be picked up.            |
+| 10: Pickups                      | Used by pickup objects. Collides with World and Default (players).            |
 | 11: World                        | For static world meshes within the environment.            |
 | 12: EntityPrecise                | GameObjects with a `HurtBox`, such as the MainHurtbox of a body.            |
 | 13: Debris                       | Used by dropped effects, such as gold from `Ghor's Tome` or ammo packs from the `Bandolier`. Also used on dropped items. Does not interact with players - for that, use `Pickups`.            |
@@ -45,7 +45,8 @@
 Layers have specific collision reactions, shown below in the screenshot or through `Edit/Project Settings > Physics`.  
 **DO NOT EDIT LAYER SETTINGS.**
 
-![Risk of Rain 2 Layer Settings](https://i.imgur.com/zq1Cjt0.png)
+![Risk of Rain 2 Layer Settings](https://i.imgur.com/f31NaWg.png)  
+*Screenshot has been edited for ease of reading.
 
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
