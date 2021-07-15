@@ -29,6 +29,7 @@ Due to how Unity References work, it's not possible to simply copy the folder, a
 1. `Survivors/ThunderHenry` folder
 2. Contents within `Survivors/ThunderHenry/`. ContentPack, Manifest and contents, assembly definion and contents, and all variables inside said assets.
 3. `ThunderHenry` or `Henry` words within scripts. Reccomended to not use `Replace`, instead go through each script and `Right click > Rename` things seperately.
+4. `Survivors/ThunderHenry/Scripts/Assets.cs` - match name of assetBundleName to Manifest's new AssetBundleName and contentPackName to `ThunderHenryContentPack's` new name.
 3. `Survivors/ThunderHenry/HenryAssets` folder
 4. Tokens within `Survivors/ThunderHenry/Scripts/Tokens.cs`
 4. All Definitions within `Survivors/ThunderHenry/Definitions` and any Token contents
