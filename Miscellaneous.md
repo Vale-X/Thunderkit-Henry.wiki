@@ -81,6 +81,8 @@ Created by: KingEnderBrine
 
 An editor script that provides a dropdown selection for any SerializableEntityState variable in the Inspector. This makes selecting a relevant SkillState for survivors and other bodies much easier. Contained within the `Editor` folder of the Unity Assets folder.
 
+`Note: There is a bug that displays all dropdowns with the same value (if multiple are displayed at once). Check the actual variable name to see what is currently selected.`
+
 ## PrefabReferencePropertyDrawer
 Created by: Ghor
 
