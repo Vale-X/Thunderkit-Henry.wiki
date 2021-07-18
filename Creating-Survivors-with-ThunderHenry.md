@@ -31,8 +31,7 @@ Due to how Unity References work, it's not possible to simply copy the folder, a
 3. `ThunderHenry` or `Henry` words within scripts. Reccomended to not use `Replace`, instead go through each script and `Right click > Rename` things seperately.
 4. `Survivors/ThunderHenry/Scripts/Assets.cs` - match name of assetBundleName to Manifest's new AssetBundleName and contentPackName to `ThunderHenryContentPack's` new name.
 5. Tokens within `Survivors/ThunderHenry/Scripts/Tokens.cs`.
-
-
+6. Definitions and other prefabs.
 
 ## Building ThunderHenry
 ThunderHenry comes with the default `Stage` pipeline from ThunderKit in the folder (`Survivors/ThunderHenry/Stage.asset`). Hitting Execute will build the mod in the unity project foder: `ThunderkitHenry/ThunderKit/Staging/ThunderHenry/plugins/ThunderHenry`. The `AssetBundle` is built seperately from the mod, and must stay with the `.dll` file. These are the minimum required files for the mod to work correctly.
@@ -40,6 +39,10 @@ ThunderHenry comes with the default `Stage` pipeline from ThunderKit in the fold
 When building for a release, select the `Stage` pipline and within `Stage Asset Bundles`, select `Chunk Based Compression` within `Asset Bundle Build Options`. This takes longer to build, but results in a much smaller file! Otherwise, use `Uncompressed Asset Bundle` for faster build times.
 
 ![ThunderKit Release Build Compression](https://i.imgur.com/GXgx7xi.png)
+
+## Troubleshooting
+
+There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|]] page contains thunderkit related things and solutions.
 
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
