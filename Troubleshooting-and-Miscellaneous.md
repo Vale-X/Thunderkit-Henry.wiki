@@ -1,5 +1,8 @@
 # Troubleshooting
 
+### My RoR2 scripts are missing!
+You can fix this issue by going into the `Packages/Risk of Rain 2` and right clicking on `Assembly-CSharp` and hitting `Reimport`. Do not use `Reimport All`, as that takes far too long.
+
 # Tags and Layers
 
 ### Tags
