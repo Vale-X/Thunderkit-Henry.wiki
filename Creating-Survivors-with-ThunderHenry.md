@@ -11,9 +11,9 @@ The ThunderHenry Unity project is a ThunderKit project with Rain Of Stages insta
 
 * [R2API](https://thunderstore.io/package/tristanmcpherson/R2API/)
 * [StubbedShaderConverter](https://github.com/Vale-X/StubbedShaderConverter)
-* KingEnderBrine's [SerializableEntityState Editor script](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#serializableentitystate-editor-script)
-* ~~Ghor (RoR2 Developer)'s [PrefabReferencePropertyDrawer](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#prefabreferencepropertydrawer)~~ Not publicly available until released with a License from Hopoo.
-* PassivePicasso (Twiner)'s [UnlockableDef Creator](https://github.com/Vale-X/Thunderkit-Henry/wiki/Miscellaneous#unlockabledef-creator)
+* KingEnderBrine's [[SerializableEntityState Editor script|Troubleshooting-and-Miscellaneous#serializableentitystate-editor-script]]
+* ~~Ghor (RoR2 Developer)'s [[PrefabReferencePropertyDrawer|Troubleshooting-and-Miscellaneous#prefabreferencepropertydrawer]]~~ Not publicly available until released with a License from Hopoo.
+* PassivePicasso (Twiner)'s [[UnlockableDef Creator|Troubleshooting-and-Miscellaneous#unlockabledef-creator]]
 
 The main bulk of the content is within the `Survivors` folder. Inside is `ThunderHenry` folder which contains the ThunderHenry survivor assembly definition and related content. If you duplicate this folder, the newly created folder's content will reference the previous folder. Please keep this in mind, and perhaps use two seperate instances of the ThunderHenry project - one for reference, and one for your custom survivor development.
 
