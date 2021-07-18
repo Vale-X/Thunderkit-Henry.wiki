@@ -88,10 +88,10 @@ Check the image below for a quick summary of skill setup in ThunderKit (Open ima
 Extra skill families are rather simple to add - you simply need to add a new `GenericSkill` component onto the Body Prefab, and add the `SkillFamily` to it. The name of the Skill Name determines the name that appears on the left within loadout selection. However, keep note this does not add extra skill slots or buttons - that requires more custom modding or the use of another mod in tandem.
 
 ## Tags and Layers
-**[[Tags|Miscellaneous#tags]]**  
-**[[Layers|Miscellaneous#layers]]**  
+**[[Tags|Troubleshooting-and-Miscellaneous#tags]]**  
+**[[Layers|Troubleshooting-and-Miscellaneous#layers]]**  
 
-Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. See **[[Tags and Layers|Miscellaneous#tags-and-layers]]** for information on each type.
+Layers and Tags must also be kept in mind when creating ThunderKit survivors, as a GameObject with an incorrect Layer or Tag can cause issues within the game. You can set a GameObject's Layer/Tag above the transform settings of the GameObject in unity, shown in the picture below. See **[[Tags and Layers|Troubleshooting-and-Miscellaneous#tags-and-layers]]** for information on each type.
 
 ![ThunderKit Layers and Tags](https://i.imgur.com/YAY5g5Y.png)
 
