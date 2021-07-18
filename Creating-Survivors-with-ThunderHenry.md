@@ -42,7 +42,7 @@ When building for a release, select the `Stage` pipline and within `Stage Asset 
 
 ## Troubleshooting
 
-There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|]] page contains thunderkit related things and solutions.
+There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|Troubleshooting-and-Miscellaneous#troubleshooting]] page contains thunderkit related things and solutions.
 
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
