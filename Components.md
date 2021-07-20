@@ -101,7 +101,7 @@ A list of Components useful for Projectiles.
 | **Projectile Controller***           | The main projectile component, contains the Ghost used for projectile visuals.                |
 | **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
 | **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
-| **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. |
+| **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. Projectiles that use this has it's team filter set to match the owner's team. |
 | **Rigidbody*** | Required to enable projectile movement. |
 | **Projectile Character Controller** | Requires a `CharacterController`, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches projectile to whatever it hits. Triggers a `UnityEvent` upon sticking.                        |
