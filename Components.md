@@ -105,6 +105,7 @@ A list of Components useful for Projectiles.
 | **Rigidbody*** | Required to enable projectile movement. |
 | **Projectile Character Controller** | Requires a `CharacterController`, travels forward with terrain collision.                       |
 | **Projectile Stick On Impact**      | Attaches projectile to whatever it hits. Triggers a `UnityEvent` upon sticking.                        |
+| **Projectile Impale On Enemy** | Spawns a prefab at the impact location on ProjectileImpact. |
 | **Projectile Fuse** | Activates `UnityEvent` after certain duration, but only usable with projectiles. Fuse automatically starts on projectile creation. |
 | **Projectile Fire Effects** | Preiodically spawns a visual effect within an offset. |
 | **Projectile Fire Children** | Fires `X` child projectiles over `Y` duration. |
