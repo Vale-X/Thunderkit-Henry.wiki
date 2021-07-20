@@ -1,3 +1,6 @@
+# Notice
+This is a not a comprehensive list, and does not contain every component usable within RoR2. It is reccomended to explore a decompiled project with [GameImporter](https://github.com/risk-of-thunder/R2Wiki/wiki/Asset-Extraction-using-Thunderkit-&-GameImporter) to discover how RoR2 uses it's components!
+
 ## Contents
 - [Unity Events](#unity-events)
 - [Player Body Components](#player-body-components)
