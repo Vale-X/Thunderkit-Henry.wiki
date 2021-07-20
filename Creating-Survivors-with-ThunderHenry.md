@@ -44,6 +44,20 @@ When building for a release, select the `Stage` pipline and within `Stage Asset 
 
 There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|Troubleshooting-and-Miscellaneous#troubleshooting]] page contains thunderkit related things and solutions.
 
+## Creating a new mdl prefab
+
+When using ThunderHenry as a template, it's reccomended to use a basic `mdl` prefab to create the base for both the `Body` and `Display` prefabs. This seperate `mdl` prefab can contain shared components used in both the `Body` and `Display` prefabs making it easier to update both. **Please note, that the `mdl` prefab within the `Body` and `Display` prefabs *MUST* be unpacked, otherwise there will be issues with SkinDef creation**.
+
+The following components are usually shared and can be set up within the `mdl` prefab:
+
+1. `Animator`
+2. `CharacterModel`
+3. `ModelSkinController`
+4. `DynamicBone` and `DynamicBoneColliders`.
+5. Any `Colliders` on the character.
+6. Any `RigidBody` components`.
+7. `CharacterJoint` components (for Ragdoll connections).
+
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
 
