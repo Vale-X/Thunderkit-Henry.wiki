@@ -3,6 +3,9 @@
 ### My RoR2 scripts are missing!
 You can fix this issue by going into the `Packages/Risk of Rain 2` and right clicking on `Assembly-CSharp` and hitting `Reimport`. Do not use `Reimport All`, as that takes far too long.
 
+### My character is moving around weirdly/flying!
+This is likely due to how you've set up `Collisions` and the `RigidBody` within the character's prefab. It is caused by your character colliding with itself. Make sure all of the Tags and Layers are correctly set, and that all of the colliders used within your `Armature` have `IsKinematic` set to `true`.
+
 # Tags and Layers
 
 ### Tags
