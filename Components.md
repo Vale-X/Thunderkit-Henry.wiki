@@ -144,6 +144,7 @@ A list of Components useful for Projectiles.
 | **Radial Force** | Pulls characters inside and applies damage based on the force. |
 | **Hook Projectile Impact** | Similar to `ProjectileSingleTargetImpact`, but pulls enemies hit by it towards the projectile's owner. |
 | **Projectile Parent Tether** | Example: `Stone Titan` boss's laser attack. Creates an effect using a prefab (prefab must have a `ChildLocator` and `LaserEnd` transform inside the locator. Periodically fires bullet attacks wherever it hits. |
+| **Projectile Inflict Timed Buff** | Doesn't deal direct damage, but adds a BuffDef for a certain duration when damage is dealt. |
 
 
 
