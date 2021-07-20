@@ -48,11 +48,10 @@ The following components can be shared and set up within the `mdl` prefab:
 
 1. `Animator`
 2. `CharacterModel`
-3. `ModelSkinController`
-4. `DynamicBone` and `DynamicBoneColliders`.
+3. `DynamicBone` and `DynamicBoneColliders`.
 5. Any `Colliders` on the character.
 6. Any `RigidBody` components`.
-7. `Ragdoll Controller` and any `CharacterJoint` components (for Ragdoll connections).
+7. Any `CharacterJoint` components (for Ragdoll connections).
 
 ## Body Prefabs/Components
 **[[Player Body Components List| Components#player-body-components]]**  
