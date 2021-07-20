@@ -40,10 +40,6 @@ When building for a release, select the `Stage` pipline and within `Stage Asset 
 
 ![ThunderKit Release Build Compression](https://i.imgur.com/GXgx7xi.png)
 
-## Troubleshooting
-
-There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|Troubleshooting-and-Miscellaneous#troubleshooting]] page contains thunderkit related things and solutions.
-
 ## Creating a new mdl prefab
 
 When using ThunderHenry as a template, it's reccomended to use a basic `mdl` prefab to create the base for both the `Body` and `Display` prefabs. This seperate `mdl` prefab can contain shared components used in both the `Body` and `Display` prefabs making it easier to update both. **Please note, that the `mdl` prefab within the `Body` and `Display` prefabs *MUST* be unpacked, otherwise there will be issues with SkinDef creation**.
@@ -111,3 +107,7 @@ Layers and Tags must also be kept in mind when creating ThunderKit survivors, as
 
 ## Sounds
 **The creation of Sounds requires a `WWise` Unity installation, which as of now has not been added to the ThunderHenry unity project. A future release will fully support custom sound creation along with a tutorial on how to do so. WWise must be installed on a fresh unity project in order to work correctly.**
+
+## Troubleshooting
+
+There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|Troubleshooting-and-Miscellaneous#troubleshooting]] page contains thunderkit related things and solutions.
