@@ -187,6 +187,7 @@ Components that have a noticable visual focus, such as movement or appearance.
 | **Object Scale Curve** | Scales the Object over a specified duration with a `Curve`. |
 | **Anti Gravity Force** | Applies a constant upwards force, counteracting gravity. Used to make GameObjects feel more floaty. |
 | **Begin Rapidly Activating and Deactivating** | Effectively a blinking toggle. Best not to use this on GameObjects with lots of children, or have the Blink Frequency too high. |
+| **Destroy On Unseen** | Destroys a GameObject upon leaving the camera's view. |
 
 ### Gameplay Miscellaneous Components
 Components that have mechanical/background effect.
