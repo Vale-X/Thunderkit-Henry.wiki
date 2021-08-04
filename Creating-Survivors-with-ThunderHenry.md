@@ -22,6 +22,12 @@ Creation of survivors differ massively between the original Henry and ThunderKit
 
 [IMAGE HERE]
 
+## Setting Up ThunderHenry
+
+ThunderHenry, like all ThunderKit based projects, requires a reference to the Risk of Rain 2's assemblies in order to function. Upon loading hte project, you should receive a popup for the ThunderKit settings window, which will prompt you to click on `Locate Game`. Select your Risk of Rain 2.exe file from wherever your game is installed, and it should import everything necessary for RoR2 modding.
+
+Afterwards, the ThunderHenry Assembly Definition within `Survivors/ThunderHenry/ThunderHenry.asmdef` will require a reference to the `Assembly-CSharp.dll` Assembly.
+
 ## Renaming ThunderHenry
 
 Due to how Unity References work, it's not possible to simply copy the folder, as such, the `Survivors/ThunderHenry` folder and contents within should be renamed for your own survivor (It is reccomended to have two copies of the ThunderHenry project, one for reference, and one for your survivor) Below are the things that should be kept in mind when renaming the project to seperate it from ThunderHenry.
