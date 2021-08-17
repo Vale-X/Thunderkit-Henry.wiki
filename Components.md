@@ -140,7 +140,7 @@ A list of Components useful for Projectiles.
 | **Projectile Proximity Beam Controller** | Uses a `LightningOrb` to damage actors within a radius periodically. |
 | **Projectile Dot Zone** | Creates a Damage Over Time zone with a radius - damages players inside periodically. |
 | **Projectile Overlap Attack** | Damages targets that enter the `HitBoxGroup`. Does not destroy on impact. |
-| **Projectile Interval Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. |
+| **Projectile Interval Overlab Attack** | Preiodically damages targets inside a `HitBoxGroup`. `procCoefficient` is hard coded to 0, so the attack will never inflict any damageType debuff (freeze, bleed, etc). |
 | **Projectile Funball Behaviour** | An AoE attack after a 'fuse' timer. Used within the Spite artifact. |
 | **Radial Force** | Pulls characters inside and applies damage based on the force. |
 | **Hook Projectile Impact** | Similar to `ProjectileSingleTargetImpact`, but pulls enemies hit by it towards the projectile's owner. |
