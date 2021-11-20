@@ -6,8 +6,11 @@ You can fix this issue by going into the `Packages/Risk of Rain 2` and right cli
 ### My mod build isn't updating!
 If you've only updated the code of a mod, make sure you refresh the `Scripts` folder to update unity with the newest versions of the scripts.
 
-### My character is moving around weirdly/flying!
-This is likely due to how you've set up `Collisions` and the `RigidBody` within the character's prefab. It is caused by your character colliding with itself. Make sure all of the Tags and Layers are correctly set, and that all of the colliders used within your `Armature` have `IsKinematic` set to `true`.
+### My survivor is moving around weirdly/flying!
+This is likely due to how you've set up `Collisions` and the `RigidBody` within the survivor's prefab. It is caused by your survivor colliding with itself. Make sure all of the Tags and Layers are correctly set, and that all of the colliders used within your `Armature` have `IsKinematic` set to `true`.
+
+### Enemies aren't attacking my survivor!
+This is due to your `MainHurtbox` not being setup correctly. Make sure you have the `MainHurtbox gameObject` within your survivor's body prefab, the `HurtBox` component is setup correctly, and said component is referenced within the mdl's `HurtBoxGroup` component.
 
 # Tags and Layers
 
