@@ -98,7 +98,7 @@ A list of Components useful for Projectiles.
 ### General Components
 | Component                           | Description                                                                                   |
 |-------------------------------------|-----------------------------------------------------------------------------------------------|
-| **Projectile Controller***           | The main projectile component, contains the Ghost used for projectile visuals.                |
+| **Projectile Controller***           | The main projectile component, contains the Ghost used for projectile visuals. If you enable `AllowPrediction`, the projectile's `NetworkIdentity` must have `LocalPlayerAuthority` set to true.                |
 | **Network Identity***                | Required for networking/multiplayer related aspects.                                          |
 | **Projectile Network transform***    | Helps transmit the location of the projectile to other network connections.                   |
 | **Team Filter***                     | For controlling which team the projectile is on, for deciding which targets to damage or not. Projectiles that use this has its team filter set to match the owner's team. |
