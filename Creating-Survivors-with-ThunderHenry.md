@@ -116,3 +116,21 @@ Layers and Tags must also be kept in mind when creating ThunderKit survivors, as
 ## Troubleshooting
 
 There are many miscellaneous issues and little things that can happen while working in ThunderKit. The [[Troubleshooting and Miscellaneous|Troubleshooting-and-Miscellaneous#troubleshooting]] page contains thunderkit related things and solutions.
+
+
+# WIP
+Content within this section is stored to be used later, and not currently reccomended to follow.
+
+## Renaming ThunderHenry [Thunder_Henry_Converter]
+
+Thanks to the work of `A Festive book852#3902`, a tool called [Thunder_Henry_Converter](https://github.com/56kyle/thunder_henry_converter) has been created for ThunderHenry that duplicates the `Survivors/ThunderHenry` folder and renames everything that mentions 'ThunderHenry' to a desired name. This makes renaming ThunderHenry a much easier and less tedious endeavour than before.
+
+1. Download `[Thunder_Henry_Converter](https://github.com/56kyle/thunder_henry_converter)` from the github.
+2. If using a freshly downloaded copy of ThunderHenry, load up the project in unity to allow all the assets to process, then `Locate Game` within the ThunderKit settings window to fully setup the project.
+3. Export the contents of the `Thunder_Henry_Converter` zip file to a folder, then open said folder. Within the address bar of file explorer, type `cmd` and press enter to open the command prompt in the correct location.
+4. Enter `pip install -r requirements.txt` to install prerequisites for the tool.
+5. Once complete, enter `.\src\create_survivor.py <path> <survivor_name>`, where `<path>` is the directory to the `ThunderkitHenry` unity project folder (which contains `Assets` and `Packages` folders) and `<survivor_name>` is the desired name of your survivor in `snake_case`.
+6. Wait until the process completes (DO NOT CLOSE THE CMD WINDOW), then open unity and wait for the files to import. After unity has finished processing, close unity. Then go back to the cmd window and press enter.
+7. Repeat step 6, opening and closing unity, then pressing enter in the cmd window.
+8. Wait until the script finishes.
+9. Done! Upon opening the project, you should find a new folder within `Assets/Survivors` with everything renamed to your <survivor_name> input.
