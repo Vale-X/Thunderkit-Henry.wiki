@@ -74,7 +74,7 @@ Any Skins relating to the survivor must have a corresponding `SkinDef`. Must be 
 ## EntityStateConfiguration
 **ThunderHenry example:** `ThunderHenry/Definitions/Skills/StateConfigs/ThunderHenry.SkillStates.SlashCombo`
 
-`EntityStateConfigurations` are how you set external variables within `EntityStates`. They can be used to set any public variable with the `[SerializeField]` attribute attached - this guarantees that they work, as issues may potentially arise without these two settings. This can also be applied to variables that are inherited from a parent script within an `EntityState`, provided they are public and have [SerializeField] as well.
+`EntityStateConfigurations` are how you set external variables within `EntityStates`. They can be used to set any public static variable with the `[SerializeField]` attribute attached - this guarantees that they work, as issues may potentially arise without these two settings. This can also be applied to variables that are inherited from a parent script within an `EntityState`, provided they are public and have [SerializeField] as well.
 
 See ThunderHenry's tutorial **[[Skills/EntityStates|Creating-Survivors-with-ThunderHenry#skillsentitystates]]** for a more in depth look at `EntityStateConfigurations`.
 
