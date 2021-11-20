@@ -125,7 +125,7 @@ Content within this section is stored to be used later, and not currently reccom
 
 Thanks to the work of `A Festive book852#3902`, a tool called [Thunder_Henry_Converter](https://github.com/56kyle/thunder_henry_converter) has been created for ThunderHenry that duplicates the `Survivors/ThunderHenry` folder and renames everything that mentions 'ThunderHenry' to a desired name. This makes renaming ThunderHenry a much easier and less tedious endeavour than before.
 
-1. Download `[Thunder_Henry_Converter](https://github.com/56kyle/thunder_henry_converter)` from the github.
+1. Download `Thunder_Henry_Converter` from the github.
 2. If using a freshly downloaded copy of ThunderHenry, load up the project in unity to allow all the assets to process, then `Locate Game` within the ThunderKit settings window to fully setup the project.
 3. Export the contents of the `Thunder_Henry_Converter` zip file to a folder, then open said folder. Within the address bar of file explorer, type `cmd` and press enter to open the command prompt in the correct location.
 4. Enter `pip install -r requirements.txt` to install prerequisites for the tool.
