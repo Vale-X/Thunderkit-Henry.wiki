@@ -121,6 +121,8 @@ There are many miscellaneous issues and little things that can happen while work
 # WIP
 Content within this section is stored to be used later, and not currently reccomended to follow.
 
+<details>
+  <summary>Renaming ThunderHenry New</summary>
 ## Renaming ThunderHenry [Thunder_Henry_Converter]
 
 Thanks to the work of `A Festive book852#3902`, a tool called [Thunder_Henry_Converter](https://github.com/56kyle/thunder_henry_converter) has been created for ThunderHenry that duplicates the `Survivors/ThunderHenry` folder and renames everything that mentions 'ThunderHenry' to a desired name. This makes renaming ThunderHenry a much easier and less tedious endeavour than before.
@@ -134,3 +136,5 @@ Thanks to the work of `A Festive book852#3902`, a tool called [Thunder_Henry_Con
 7. Repeat step 6, opening and closing unity, then pressing enter in the cmd window.
 8. Wait until the script finishes.
 9. Done! Upon opening the project, you should find a new folder within `Assets/Survivors` with everything renamed to your <survivor_name> input.
+
+</details>
