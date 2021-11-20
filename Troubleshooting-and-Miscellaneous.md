@@ -10,7 +10,7 @@ If you've only updated the code of a mod, make sure you refresh the `Scripts` fo
 This is likely due to how you've set up `Collisions` and the `RigidBody` within the survivor's prefab. It is caused by your survivor colliding with itself. Make sure all of the Tags and Layers are correctly set, and that all of the colliders used within your `Armature` have `IsKinematic` set to `true`.
 
 ### Enemies aren't attacking my survivor!
-This is due to your `MainHurtbox` not being setup correctly. Make sure you have the `MainHurtbox gameObject` within your survivor's body prefab, the `HurtBox` component is setup correctly, and said component is referenced within the mdl's `HurtBoxGroup` component.
+This is likely due to your `MainHurtbox` not being setup correctly. Make sure you have the `MainHurtbox gameObject` within your survivor's body prefab, the `HurtBox` component is setup correctly, and said component is referenced within the mdl's `HurtBoxGroup` component.
 
 # Tags and Layers
 
