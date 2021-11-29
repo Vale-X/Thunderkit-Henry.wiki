@@ -158,7 +158,6 @@ Components relating to the Projectile Ghost, the visual aspect of a Projectile. 
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 | **Projectile Ghost Controller*** | All Prefabs that will be used as Projectile Ghosts must have a `ProjectileGhostController`. |
 | **VFX Attributes**               | All GameObjects with visual effects (Particles) must have a `VFXAttributes` component.     |
-| **Effect Component** | Used for positioning and matching the ghost to the parent projectile. |
 | **Detach Particle On Destroy and End Emission** | Disconnects the particle and ends emmission, allowing a particle effect to finish more 'naturally' instead of suddenly disappearing. |
 | **Detach Trail On Destroy** | Detaches any `TrailRenderers` listed when Destroyed.
 | **Tether VfX** | Makes the prefab a Tether. Requres an `AnimateShaderAlpha`. |
@@ -174,6 +173,7 @@ Components that can be used in multiple locations and don't fit in with a set ca
 Components that have a noticable visual focus, such as movement or appearance.
 | Component                           | Description                                                                                |
 |-------------------------------------|--------------------------------------------------------------------------------------------|
+| **Effect Component** | Used to apply `EffectData` to any visual effect GameObject. This component is used for most visual effects that are not projectile ghosts, and is required in order to spawn an effect with `EffectManager.SpawnEffect()`. |
 | **Shake Emitter**                   | Creates a camera shake near the projectile.                                                |
 | **Apply Torque On Start**           | Applies a spin to the GameObject upon start.                                               |
 | **Velocity Random On Start** | Selects a random velocity within a range and cone upon start. |
