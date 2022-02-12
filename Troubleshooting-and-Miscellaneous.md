@@ -45,6 +45,7 @@ The above example will cause the `ChargeSwordBeam` skill to interrupt any skill 
 | InitialBurst   | Unused by RoR2 (?).            |
 | Chest          | Unused by RoR2 (?).            |
 | CamAttachPoint | Unused by RoR2 (?).            |
+
 *Please contact me on discord if you know if/how these tags are used!*
 
 ### Layers
