@@ -10,7 +10,23 @@ If you've only updated the code of a mod, make sure you refresh the `Scripts` fo
 This is likely due to how you've set up `Collisions` and the `RigidBody` within the survivor's prefab. It is caused by your survivor colliding with itself. Make sure all of the Tags and Layers are correctly set, and that all of the colliders used within your `Armature` have `IsKinematic` set to `true`.
 
 ### Enemies aren't attacking my survivor!
-This is likely due to your `MainHurtbox` not being setup correctly. Make sure you have the `MainHurtbox gameObject` within your survivor's body prefab, the `HurtBox` component is setup correctly, and said component is referenced within the mdl's `HurtBoxGroup` component.
+This is likely due to your `MainHurtbox` not being setup correctly. Make sure you have the `MainHurtbox GameObject` within your survivor's body prefab, the `HurtBox` component is setup correctly, and said component is referenced within the mdl's `HurtBoxGroup` component.
+
+# InterruptPriority
+
+When skills are acting strange, one of the first things to look at is `InterruptPriority`. This is generally located within two places: the `SkillDef` and the `.cs` code of the skill state itself. InterruptPriority allows one skill to end the activation of another skill early, and if set up incorrectly, can cause strange interactions. Skills can interrupt any active skill ***that is part of the same EntityStateMachine*** with a lower 'level' of InterruptPriority. An easy way to remember which is which is through 'attacking' and 'defending':
+
+**SkillDef InterruptPriority:** The 'Attacking' InterruptPriority.  
+![](https://i.imgur.com/JfbkOQZ.png)  
+
+**Code InterruptPriotiy:** The 'Defending' InterruptPriority.  
+![](https://i.imgur.com/9WN2Nfx.png)  
+
+#### *Priority level (lowest to highest): Any < Skill < PrioritySkill < Pain < Frozen < Vehicle < Death*  
+
+If the 'Attacking' InterruptPriority is the same or higher than the 'Defending' currently active skill, the defending skill will be interrupted and the attacking skill will activate. This can potentially include interrupting itself, so make sure the SkillDef priority is not higher than the Code priority - unless you want it to interrupt itself! 
+
+The above example will cause the `ChargeSwordBeam` skill to interrupt any skill with a 'defending' InterruptPriority of `Any` or `Skill`, which currently includes itself! Make sure to keep InterruptPriority in mind when working on skills, and be sure to test any `Secondary` or `Utility` skills with `Backup Magazines` and `Hardlight Afterburners`, respectively!
 
 # Tags and Layers
 
