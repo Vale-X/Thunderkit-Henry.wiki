@@ -79,6 +79,8 @@ Layers have specific collision reactions, shown below in the screenshot or throu
 | 23: EnemyBody                    | Assigned automatically in-game.            |
 | 24: TriggerZone                  | Colliders that have Trigger enabled.            |
 
+*Please contact me on discord if you know if/how these tags are used!*
+
 # Deployables
 Deployables are a type of GameObject that has the Deployable component attached, and is usually in the form of a Projectile or Body. There are a limited number of DeployableSlots, each with a hard-coded limit to them. Below is a list of each Slot and it's limit. You can add a custom DeployableSlot through R2API.
 
