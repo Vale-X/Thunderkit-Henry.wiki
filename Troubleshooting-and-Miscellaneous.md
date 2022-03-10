@@ -91,7 +91,7 @@ Deployables are a type of GameObject that has the Deployable component attached,
 | DeployableSlot                   | Limit                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
 | **EngiMine**             | Secondary max stock. Otherwise, 4.  |     
-| **EngiTurret** | 2. |
+| **EngiTurret** | 2. 3 if using a Lysate Cell. |
 | **BeetleGuardAlly*** | Number of `Queen's Gland` items you have. Doubled by Swarm Artifact. |
 | **EngiBubbleShield** | 1. |
 | **LoaderPylon** | 3. |
