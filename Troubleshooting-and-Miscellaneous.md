@@ -1,7 +1,7 @@
 # Troubleshooting
 
 ### My RoR2 scripts are missing!
-You can fix this issue by going into the `Packages/Risk of Rain 2` and right clicking on `Assembly-CSharp` and hitting `Reimport`. Do not use `Reimport All`, as that takes far too long.
+You can fix this issue by going into the `Packages/Risk of Rain 2` and right clicking on `RoR2` and hitting `Reimport`. Do not use `Reimport All`, as that takes far too long.
 
 ### My mod build isn't updating!
 If you've only updated the code of a mod, make sure you refresh the `Scripts` folder to update unity with the newest versions of the scripts.
