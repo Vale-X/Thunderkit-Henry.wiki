@@ -101,7 +101,13 @@ Check the image below for a quick summary of skill setup in ThunderKit (Open ima
 ![ThunderHenry Risk of Rain 2 Tutorial Skills SkillStates SkillDef EntityStateConfiguration AssemblyQualifiedName](https://i.imgur.com/KwAKDFR.png)
 
 ### Adding additional skill families
-Extra skill families are rather simple to add - you simply need to add a new `GenericSkill` component onto the Body Prefab, and add the `SkillFamily` to it. The name of the Skill Name determines the name that appears on the left within loadout selection. However, keep note this does not add extra skill slots or buttons - that requires more custom modding or the use of another mod in tandem.
+Extra skill families are rather simple to add - you simply need to add a new `GenericSkill` component onto the Body Prefab, and add the `SkillFamily` to it. The Skill Name determines the name that appears on the left within loadout selection. However, keep note this does not add extra skill slots or buttons - that requires more custom modding or the use of another mod in tandem.
+
+### Passives
+
+Passives are unique, in that instead of being contained within a skill, they are effectively just extra tokens and an icon in the character select screen. To add a passive, go to the `SkillLocator` component in your surivor's `CharacterBody`, expand the `Passive Skill` section. You can then enable passives on the survivor, and attach appropriate tokens and icons. You need to add the code for your passive anywhere you think is appropriate. For example, ThunderHenry's passive is in his custom `HenryController` component on his `CharacterBody`.
+
+![ThunderHenry's passive skill](https://i.imgur.com/1CXwJoz.png)
 
 ## Tags and Layers
 **[[Tags|Troubleshooting-and-Miscellaneous#tags]]**  
