@@ -105,7 +105,7 @@ Extra skill families are rather simple to add - you simply need to add a new `Ge
 
 ### Passives
 
-Passives are unique, in that instead of being contained within a skill, they are effectively just extra tokens and an icon in the character select screen. To add a passive, go to the `SkillLocator` component in your surivor's `CharacterBody`, expand the `Passive Skill` section. You can then enable passives on the survivor, and attach appropriate tokens and icons. You need to add the code for your passive anywhere you think is appropriate. For example, ThunderHenry's passive is in his custom `HenryController` component on his `CharacterBody`.
+Passives are unique in that, instead of being contained within a skill, they are effectively just extra tokens and an icon in the character select screen. To add a passive, go to the `SkillLocator` component in your surivor's `CharacterBody`, expand the `Passive Skill` section. You can then enable passives on the survivor, and attach appropriate tokens and icons. You need to add the code for your passive anywhere you think is appropriate. For example, ThunderHenry's passive is in his custom `HenryController` component on his `CharacterBody`.
 
 ![ThunderHenry's passive skill](https://i.imgur.com/1CXwJoz.png)
 
