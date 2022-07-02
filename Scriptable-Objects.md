@@ -15,7 +15,7 @@ Descriptions of various ScriptableObjects (usually Definitions) that ThunderKit 
 - [ItemDisplayRuleSet](#itemdisplayruleset)  
 
 ## Tokens
-Tokens are string variables used within ScriptableObjects and other components throughout the game. They are usually used to easily translate the game to other languages, but it's good to use these to both avoid conflicts and have a centrilised location to change them. Tokens must be added to the game through `R2API's` `LanguageAPI`. An example can be seen within `ThunderHenry/Scripts/Tokens.cs`. The tokens must be manually entered into the string token variable, so keep that in mind if you make any changes to Tokens throughout development.
+Tokens are string variables used within ScriptableObjects and other components throughout the game. They are usually used to easily translate the game to other languages, but it's good to use these to both avoid conflicts and have a centrilised location to change them. Tokens can be added to the game through `R2API's` `LanguageAPI`. An example can be seen within `ThunderHenry/Scripts/Tokens.cs`. The tokens must be manually entered into the string token variable, so keep that in mind if you make any changes to Tokens throughout development.
 
 ## SurvivorDef 
 **ThunderHenry example:** `ThunderHenry/Definitions/ThunderHenryDef` 
