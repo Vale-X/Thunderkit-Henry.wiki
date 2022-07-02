@@ -20,7 +20,7 @@ Many components have variables called `UnityEvents`, which were difficult to wor
 
 [IMAGE HERE, Bandit2ShivProjectile]
 
-The `ScriptableObject` [`GlobalEventMethodLibrary`]() can be created within a project and used to activate global functions within `UnityEvents`, such as skipping a stage, ending the run, or logging a message.
+The `ScriptableObject` `GlobalEventMethodLibrary` can be created within a project and used to activate global functions within `UnityEvents`, such as skipping a stage, ending the run, or logging a message.
 
 | Component                   | Description                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------|
